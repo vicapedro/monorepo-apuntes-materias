@@ -1,0 +1,3369 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Unidad 2 - Banco nuevo/2.1 DHCP</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 DHCP - 01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;En DHCPv4, ¿qué mensaje inicia normalmente el proceso para obtener una dirección?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El cliente busca servidores disponibles.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;DHCPDISCOVER&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El cliente busca servidores disponibles.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;DHCPOFFER&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Es la respuesta del servidor que propone una dirección.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;DHCPACK&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Confirma la concesión después de la solicitud del cliente.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 DHCP - 02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué describe un scope DHCPv4?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El scope define el pool y parámetros para una red específica.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El conjunto administrado de direcciones y opciones para una subred.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El scope define el pool y parámetros para una red específica.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La lista de registros DNS MX de un dominio.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;MX identifica servidores de correo, no asignaciones DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La tabla de rutas locales de un switch.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una tabla de rutas no define concesiones ni opciones DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 DHCP - 03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Una impresora debe obtener siempre la misma IPv4 mediante DHCP. ¿Qué configura el administrador?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;La reserva vincula la dirección con el cliente identificado.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Una reserva asociada al identificador de la impresora.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La reserva vincula la dirección con el cliente identificado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Un registro DNS PTR.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;PTR resuelve una dirección a nombre; no asigna direcciones.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Un TTL más bajo en DNS.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El TTL controla caché DNS, no la selección de dirección DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 DHCP - 04</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Una VLAN no recibe ofertas de un servidor DHCP situado en otra subred. ¿Qué componente suele requerirse en su gateway?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El relay retransmite las solicitudes entre subredes.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;DHCP relay configurado hacia el servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El relay retransmite las solicitudes entre subredes.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Un registro MX.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;MX interviene en la entrega de correo, no transporta solicitudes DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Una ruta estática en el navegador.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El navegador no reenvía broadcasts DHCP entre subredes.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 DHCP - 05</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Para qué se usa la opción DHCPv4 de default gateway?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El gateway encamina tráfico destinado a otras redes.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Indicar al cliente el router para destinos fuera de su subred.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El gateway encamina tráfico destinado a otras redes.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Indicar la autoridad de certificación del navegador.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La autoridad de certificación no es el gateway IP del cliente.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Elegir el nombre de usuario de LDAP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El usuario LDAP no define la ruta por defecto.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 DHCP - 06</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Los nuevos clientes no reciben IPv4; los logs muestran todas las direcciones del scope concesionadas. ¿Qué revisar primero?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Un pool agotado impide conceder nuevas direcciones.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;La capacidad del pool y sus leases activos.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un pool agotado impide conceder nuevas direcciones.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El certificado del servidor HTTPS.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un certificado web vencido no explica el agotamiento del pool DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El registro MX del dominio.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;MX afecta la recepción de correo, no la disponibilidad de leases.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 DHCP - 07</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué representa el lease time?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El cliente puede intentar renovarla antes de su vencimiento.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El tiempo durante el cual se concede una dirección al cliente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El cliente puede intentar renovarla antes de su vencimiento.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La duración máxima de una sesión SSH.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SSH gestiona sesiones de acceso remoto, no el lease DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El tiempo que un archivo permanece en caché HTTP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La caché HTTP no determina la concesión de direcciones.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 DHCP - 08</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;En un scope DHCPv4 para una LAN, ¿qué dos parámetros pueden entregarse al cliente? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El cliente puede recibir la dirección del router predeterminado. El scope puede indicar qué resolvedores DNS usar. DHCP no debe distribuir contraseñas privadas como configuración de clientes. Una clave privada no es una opción de configuración que deba repartirse a los clientes.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Default gateway&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El cliente puede recibir la dirección del router predeterminado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Servidores DNS&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El scope puede indicar qué resolvedores DNS usar.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Contraseña privada de todos los usuarios&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;DHCP no debe distribuir contraseñas privadas como configuración de clientes.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Clave privada TLS del servidor web&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una clave privada no es una opción de configuración que deba repartirse a los clientes.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 DHCP - 09</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Para evitar conflictos al crear un scope, ¿qué dos medidas son pertinentes? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El inventario evita asignar dinámicamente una dirección ya usada. Las exclusiones y reservas ayudan a prevenir duplicados. Dos hosts con la misma dirección generan un conflicto de IP. Ignorar reservas puede producir solapamientos con asignaciones existentes.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Revisar las direcciones estáticas existentes&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El inventario evita asignar dinámicamente una dirección ya usada.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Excluir o reservar las direcciones que corresponda&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Las exclusiones y reservas ayudan a prevenir duplicados.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Asignar la misma dirección estática a dos hosts&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Dos hosts con la misma dirección generan un conflicto de IP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Omitir la comprobación de reservas&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Ignorar reservas puede producir solapamientos con asignaciones existentes.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>2.1 DHCP - 10</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relaciona cada término con la función que le corresponde.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Scope: Pool y opciones de una subred. Reserva: Dirección asignada a un cliente identificado. Relay: Reenvío de solicitudes entre subredes.&lt;/p&gt;</text>
+    </generalfeedback>
+    <correctfeedback format="html">
+      <text>&lt;p&gt;Correcto. Scope: Pool y opciones de una subred. Reserva: Dirección asignada a un cliente identificado. Relay: Reenvío de solicitudes entre subredes.&lt;/p&gt;</text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text>&lt;p&gt;Alguna relación no corresponde: Scope: Pool y opciones de una subred. Reserva: Dirección asignada a un cliente identificado. Relay: Reenvío de solicitudes entre subredes. Las funciones no son intercambiables.&lt;/p&gt;</text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text>&lt;p&gt;Las relaciones son incorrectas porque se atribuyen funciones a términos que no las realizan. Scope: Pool y opciones de una subred. Reserva: Dirección asignada a un cliente identificado. Relay: Reenvío de solicitudes entre subredes.&lt;/p&gt;</text>
+    </incorrectfeedback>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>&lt;p&gt;Scope&lt;/p&gt;</text>
+      <answer>
+        <text>Pool y opciones de una subred</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;Reserva&lt;/p&gt;</text>
+      <answer>
+        <text>Dirección asignada a un cliente identificado</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;Relay&lt;/p&gt;</text>
+      <answer>
+        <text>Reenvío de solicitudes entre subredes</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Unidad 2 - Banco nuevo/2.2 DNS</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 DNS - 01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué registro asocia un nombre con una dirección IPv4?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;A almacena una dirección IPv4 asociada al nombre.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;A&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;A almacena una dirección IPv4 asociada al nombre.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;AAAA&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;AAAA se utiliza para direcciones IPv6, no IPv4.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;MX&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;MX identifica servidores de correo, no almacena la IPv4 del nombre.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 DNS - 02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué registro indica qué servidor recibe correo para un dominio?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;MX anuncia un host de correo y su preferencia.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;MX&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;MX anuncia un host de correo y su preferencia.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;PTR&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;PTR se usa para resolución inversa, no para seleccionar servidores de correo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;TXT&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;TXT puede almacenar texto como políticas SPF, pero no sustituye al MX.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 DNS - 03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;El autoritativo devuelve la dirección nueva, pero un resolvedor conserva la anterior dentro de su TTL. ¿Cuál es la causa más probable?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El resolvedor puede mantenerla hasta que expire su TTL.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Una respuesta anterior permanece en caché.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El resolvedor puede mantenerla hasta que expire su TTL.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El cliente cambió de protocolo de transporte a SSH.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SSH no controla la caducidad de respuestas DNS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El servidor DHCP convirtió el registro A en MX.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;DHCP no transforma tipos de registros DNS en la caché.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 DNS - 04</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué significa un TTL de 300 segundos en una respuesta DNS?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El TTL limita durante cuánto tiempo puede reutilizarse la respuesta almacenada.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El tiempo máximo indicado para conservar esa respuesta en caché.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El TTL limita durante cuánto tiempo puede reutilizarse la respuesta almacenada.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El tiempo obligatorio de conexión de cada cliente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El TTL DNS no limita la duración de conexiones del cliente.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La prioridad de un servidor MX.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La preferencia MX es un campo distinto del TTL.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 DNS - 05</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Para qué se utiliza un registro PTR?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;PTR participa en la búsqueda inversa de dirección a nombre.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Para asociar una dirección IP con un nombre en resolución inversa.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;PTR participa en la búsqueda inversa de dirección a nombre.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para cifrar una consulta DNS mediante TLS.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;PTR es un tipo de registro y no activa cifrado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para repartir direcciones IP a clientes.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La asignación dinámica corresponde a DHCP, no a PTR.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 DNS - 06</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué diferencia a un DNS autoritativo de un resolvedor recursivo?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Ambos tienen funciones distintas en la resolución.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El autoritativo publica datos de sus zonas; el recursivo consulta en nombre de clientes.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Ambos tienen funciones distintas en la resolución.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El autoritativo asigna leases y el recursivo entrega correo.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Leases y correo corresponden principalmente a DHCP y SMTP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El autoritativo solo administra certificados TLS.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Administrar certificados no define la función de un servidor DNS autoritativo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 DNS - 07</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué registro se utiliza normalmente para asociar un alias a otro nombre canónico?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;CNAME identifica otro nombre como destino del alias.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;CNAME&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;CNAME identifica otro nombre como destino del alias.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;SOA&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SOA describe parámetros de autoridad de una zona; no es el alias solicitado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;AAAA&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;AAAA publica una IPv6, no otro nombre canónico.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 DNS - 08</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos pares de registro y función son correctos? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;A asocia un nombre con IPv4. AAAA asocia un nombre con IPv6. La resolución inversa se asocia a PTR; MX anuncia servidores de correo. PTR es un registro de resolución inversa y no una concesión DHCP.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;A: nombre a IPv4&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;A asocia un nombre con IPv4.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;AAAA: nombre a IPv6&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;AAAA asocia un nombre con IPv6.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;MX: dirección IPv4 a nombre inverso&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La resolución inversa se asocia a PTR; MX anuncia servidores de correo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;PTR: lease DHCP activo&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;PTR es un registro de resolución inversa y no una concesión DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 DNS - 09</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Antes de migrar una dirección DNS, ¿qué dos prácticas ayudan a verificar la transición? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Confirma qué respuesta publica la zona de origen. Permite observar respuestas en caché y su vigencia. Los resolvedores pueden conservar la respuesta hasta su TTL. Eliminar la zona puede interrumpir resolución y no es una estrategia de actualización.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Consultar el servidor autoritativo&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Confirma qué respuesta publica la zona de origen.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Consultar un resolvedor recursivo y revisar el TTL&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Permite observar respuestas en caché y su vigencia.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Suponer que toda caché se invalida inmediatamente&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los resolvedores pueden conservar la respuesta hasta su TTL.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Eliminar la zona DNS para forzar la propagación&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Eliminar la zona puede interrumpir resolución y no es una estrategia de actualización.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>2.2 DNS - 10</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relaciona cada término con la función que le corresponde.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;A: Nombre a dirección IPv4. MX: Servidor de recepción de correo. PTR: Dirección IP a nombre en consulta inversa.&lt;/p&gt;</text>
+    </generalfeedback>
+    <correctfeedback format="html">
+      <text>&lt;p&gt;Correcto. A: Nombre a dirección IPv4. MX: Servidor de recepción de correo. PTR: Dirección IP a nombre en consulta inversa.&lt;/p&gt;</text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text>&lt;p&gt;Alguna relación no corresponde: A: Nombre a dirección IPv4. MX: Servidor de recepción de correo. PTR: Dirección IP a nombre en consulta inversa. Las funciones no son intercambiables.&lt;/p&gt;</text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text>&lt;p&gt;Las relaciones son incorrectas porque se atribuyen funciones a términos que no las realizan. A: Nombre a dirección IPv4. MX: Servidor de recepción de correo. PTR: Dirección IP a nombre en consulta inversa.&lt;/p&gt;</text>
+    </incorrectfeedback>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>&lt;p&gt;A&lt;/p&gt;</text>
+      <answer>
+        <text>Nombre a dirección IPv4</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;MX&lt;/p&gt;</text>
+      <answer>
+        <text>Servidor de recepción de correo</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;PTR&lt;/p&gt;</text>
+      <answer>
+        <text>Dirección IP a nombre en consulta inversa</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Unidad 2 - Banco nuevo/2.3 SSH</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 SSH - 01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Al conectarse a un servidor SSH nuevo, ¿qué debe verificarse por un canal confiable?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Verificarla ayuda a detectar un servidor suplantado.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;La huella de la clave de host del servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Verificarla ayuda a detectar un servidor suplantado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El TTL del registro MX.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El TTL MX no autentica la clave de host SSH.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El tamaño del lease DHCP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El lease no demuestra la identidad del servidor SSH.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 SSH - 02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Dónde debe mantenerse la clave privada del usuario SSH?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;La clave privada no debe compartirse ni instalarse como clave pública.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Bajo control del usuario, protegida en el cliente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La clave privada no debe compartirse ni instalarse como clave pública.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;En el archivo authorized_keys del servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;authorized_keys contiene claves públicas autorizadas, no claves privadas.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;En un registro TXT público de DNS.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Publicar la clave privada permitiría su uso por terceros.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 SSH - 03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Para qué sirve authorized_keys en OpenSSH?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El servidor usa esas claves para autorizar la autenticación por clave pública.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Para listar claves públicas permitidas para una cuenta.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El servidor usa esas claves para autorizar la autenticación por clave pública.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para almacenar contraseñas en texto claro.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El archivo no es un almacén de contraseñas.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para declarar las rutas IP del servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Las rutas IP se administran en la configuración de red, no en authorized_keys.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 SSH - 04</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Un cliente SSH advierte que cambió la clave de host. ¿Cuál es la acción adecuada?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Un reemplazo legítimo y una suplantación pueden generar la misma advertencia.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Verificar la nueva huella por un canal independiente antes de actualizar la clave conocida.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un reemplazo legítimo y una suplantación pueden generar la misma advertencia.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Ignorar siempre la advertencia y continuar.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Aceptar sin comprobar impide detectar una posible suplantación.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Borrar todas las contraseñas del servidor DNS.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Las contraseñas DNS no validan la identidad criptográfica del servidor SSH.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 SSH - 05</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Para qué sirve un túnel SSH local?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El reenvío local transporta conexiones por la sesión SSH.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Para conectar un puerto local con un destino accesible a través del servidor SSH.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El reenvío local transporta conexiones por la sesión SSH.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para convertir directamente HTTP en DNS.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El túnel transporta tráfico; no convierte protocolos HTTP en DNS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para publicar la clave privada del usuario.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El reenvío no requiere publicar la clave privada.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 SSH - 06</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué comando permite abrir una sesión SSH para el usuario admin en host.ejemplo.test?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;ssh invoca el cliente con usuario y host.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;ssh admin@host.ejemplo.test&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;ssh invoca el cliente con usuario y host.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;dig admin@host.ejemplo.test&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;dig realiza consultas DNS; no inicia una sesión SSH.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;ping admin@host.ejemplo.test&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;ping prueba conectividad ICMP y no autentica una sesión.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 SSH - 07</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué propiedad ofrece SSH durante una conexión correctamente verificada?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;SSH protege la sesión y la verificación de host confirma la identidad esperada.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Cifrado del tráfico y autenticación del servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SSH protege la sesión y la verificación de host confirma la identidad esperada.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Cifrado automático de todas las redes de la organización.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SSH protege la conexión o túnel establecido, no todo el tráfico de la red.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Garantía de que el usuario no puede ejecutar comandos peligrosos.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los permisos y políticas del servidor determinan las acciones permitidas.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 SSH - 08</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos prácticas mejoran la autenticación SSH por claves? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;La clave privada debe permanecer bajo control del usuario. La verificación ayuda a detectar suplantación del servidor. Compartirla dificulta la atribución y expone la identidad de acceso. Esto impide detectar cambios de identidad potencialmente maliciosos.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Proteger la clave privada del usuario&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La clave privada debe permanecer bajo control del usuario.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Verificar la huella de host por un canal confiable&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La verificación ayuda a detectar suplantación del servidor.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Compartir la clave privada con todo el equipo&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Compartirla dificulta la atribución y expone la identidad de acceso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Aceptar cualquier clave de host sin verificar&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Esto impide detectar cambios de identidad potencialmente maliciosos.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 SSH - 09</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos afirmaciones sobre SSH son correctas? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El canal SSH protege el tráfico de la sesión. SSH admite reenvío de puertos a través de la conexión. Los permisos dependen de la cuenta y de la política del servidor. SSH y NFS tienen funciones distintas; uno no sustituye automáticamente al otro.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Puede ofrecer una sesión remota cifrada&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El canal SSH protege el tráfico de la sesión.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Puede transportar conexiones mediante port forwarding&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SSH admite reenvío de puertos a través de la conexión.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Siempre concede privilegios root al usuario&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los permisos dependen de la cuenta y de la política del servidor.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Reemplaza el sistema de archivos NFS en todos los casos&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SSH y NFS tienen funciones distintas; uno no sustituye automáticamente al otro.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>2.3 SSH - 10</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relaciona cada término con la función que le corresponde.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Clave privada: Se protege en el cliente. Clave de host: Permite verificar la identidad del servidor. Port forwarding: Transporta conexiones a través de SSH.&lt;/p&gt;</text>
+    </generalfeedback>
+    <correctfeedback format="html">
+      <text>&lt;p&gt;Correcto. Clave privada: Se protege en el cliente. Clave de host: Permite verificar la identidad del servidor. Port forwarding: Transporta conexiones a través de SSH.&lt;/p&gt;</text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text>&lt;p&gt;Alguna relación no corresponde: Clave privada: Se protege en el cliente. Clave de host: Permite verificar la identidad del servidor. Port forwarding: Transporta conexiones a través de SSH. Las funciones no son intercambiables.&lt;/p&gt;</text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text>&lt;p&gt;Las relaciones son incorrectas porque se atribuyen funciones a términos que no las realizan. Clave privada: Se protege en el cliente. Clave de host: Permite verificar la identidad del servidor. Port forwarding: Transporta conexiones a través de SSH.&lt;/p&gt;</text>
+    </incorrectfeedback>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>&lt;p&gt;Clave privada&lt;/p&gt;</text>
+      <answer>
+        <text>Se protege en el cliente</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;Clave de host&lt;/p&gt;</text>
+      <answer>
+        <text>Permite verificar la identidad del servidor</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;Port forwarding&lt;/p&gt;</text>
+      <answer>
+        <text>Transporta conexiones a través de SSH</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Unidad 2 - Banco nuevo/2.4 FTP y TFTP</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.4 FTP y TFTP - 01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué distingue al modo FTP pasivo?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;En pasivo el servidor anuncia un puerto y el cliente se conecta a él.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El cliente inicia la conexión de datos hacia el servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;En pasivo el servidor anuncia un puerto y el cliente se conecta a él.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El servidor abre siempre la conexión de datos hacia el cliente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Ese comportamiento describe el FTP activo clásico.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La transferencia se realiza necesariamente por UDP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;FTP usa TCP; UDP es característico de TFTP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.4 FTP y TFTP - 02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué canal de FTP transporta normalmente comandos como USER y PASS?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;FTP separa control y datos en conexiones diferentes.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El canal de control TCP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;FTP separa control y datos en conexiones diferentes.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El canal de datos UDP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;FTP no usa UDP para su canal de control.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Una consulta DNS MX.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;MX es un registro DNS para correo, no un canal FTP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.4 FTP y TFTP - 03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué limitación de seguridad tiene FTP sin protección adicional?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;FTP plano expone información a quien pueda observar la conexión.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;No cifra por sí mismo credenciales ni datos.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;FTP plano expone información a quien pueda observar la conexión.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Siempre exige un certificado TLS válido.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;TLS se usa con FTPS; FTP plano no lo exige.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Solo puede funcionar en redes aisladas.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;FTP puede operar en otras redes, aunque sin protección presenta riesgos.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.4 FTP y TFTP - 04</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué característica identifica a TFTP?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;TFTP es simple y requiere controles externos para proteger su uso.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Usa UDP y no incorpora autenticación ni cifrado propios.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;TFTP es simple y requiere controles externos para proteger su uso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Usa SSH y claves de host para cada transferencia.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Eso corresponde a protocolos sobre SSH, no a TFTP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Exige una sesión TLS en el navegador.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;TFTP no requiere HTTP ni TLS del navegador.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.4 FTP y TFTP - 05</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;El login FTP funciona, pero una transferencia pasiva falla. El firewall bloquea el rango pasivo del servidor. ¿Qué corregir?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El cliente necesita alcanzar el puerto de datos anunciado.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Permitir el rango pasivo configurado según la política.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El cliente necesita alcanzar el puerto de datos anunciado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Abrir únicamente el puerto DNS UDP 53.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El puerto DNS no habilita las conexiones de datos FTP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Desactivar el servidor DHCP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;DHCP no corrige el bloqueo del canal de datos FTP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.4 FTP y TFTP - 06</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué describe FTPS?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;FTPS incorpora TLS a FTP para proteger las conexiones configuradas.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;FTP protegido mediante TLS, sujeto a su configuración de canales.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;FTPS incorpora TLS a FTP para proteger las conexiones configuradas.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;TFTP que cambia automáticamente UDP por SSH.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;TFTP no se convierte en FTPS mediante SSH.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Un sinónimo de SFTP, el protocolo de transferencia sobre SSH.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SFTP y FTPS son protocolos distintos, aunque ambos pueden proteger transferencias.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.4 FTP y TFTP - 07</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Se requiere usar TFTP para arrancar un equipo heredado. ¿Qué medida reduce su exposición?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El aislamiento compensa parcialmente la ausencia de autenticación propia.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Restringirlo a una red de gestión y a clientes autorizados.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El aislamiento compensa parcialmente la ausencia de autenticación propia.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Exponerlo sin restricciones a Internet.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La exposición pública permite solicitudes no autorizadas al servicio.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Suponer que UDP garantiza cifrado.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;UDP transporta datagramas y no cifra el contenido por sí mismo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.4 FTP y TFTP - 08</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos afirmaciones sobre FTP son correctas? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;FTP distingue los canales de control y transferencia. El cliente conecta al puerto anunciado por el servidor. FTP sin TLS no cifra sus credenciales por sí solo. FTP utiliza TCP para sus conexiones de control y datos.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Utiliza conexiones separadas para control y datos&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;FTP distingue los canales de control y transferencia.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;En pasivo el cliente inicia la conexión de datos&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El cliente conecta al puerto anunciado por el servidor.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;FTP plano cifra siempre la contraseña&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;FTP sin TLS no cifra sus credenciales por sí solo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;El modo activo usa UDP para todos sus datos&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;FTP utiliza TCP para sus conexiones de control y datos.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.4 FTP y TFTP - 09</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos medidas son apropiadas para una transferencia segura de archivos? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Estos protocolos ofrecen protección si se configuran y verifican correctamente. El aislamiento reduce la exposición de un protocolo sin autenticación propia. TFTP carece de autenticación y cifrado propios. FTP plano no cifra credenciales ni datos automáticamente.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Usar FTPS o SFTP cuando se requiera protección en tránsito&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Estos protocolos ofrecen protección si se configuran y verifican correctamente.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Restringir TFTP a una red de gestión autorizada&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El aislamiento reduce la exposición de un protocolo sin autenticación propia.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Publicar TFTP sin restricciones en Internet&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;TFTP carece de autenticación y cifrado propios.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Considerar que FTP plano cifra la sesión por defecto&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;FTP plano no cifra credenciales ni datos automáticamente.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>2.4 FTP y TFTP - 10</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relaciona cada término con la función que le corresponde.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;FTP activo: Servidor inicia el canal de datos clásico. FTP pasivo: Cliente inicia el canal de datos. TFTP: Transferencia simple mediante UDP.&lt;/p&gt;</text>
+    </generalfeedback>
+    <correctfeedback format="html">
+      <text>&lt;p&gt;Correcto. FTP activo: Servidor inicia el canal de datos clásico. FTP pasivo: Cliente inicia el canal de datos. TFTP: Transferencia simple mediante UDP.&lt;/p&gt;</text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text>&lt;p&gt;Alguna relación no corresponde: FTP activo: Servidor inicia el canal de datos clásico. FTP pasivo: Cliente inicia el canal de datos. TFTP: Transferencia simple mediante UDP. Las funciones no son intercambiables.&lt;/p&gt;</text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text>&lt;p&gt;Las relaciones son incorrectas porque se atribuyen funciones a términos que no las realizan. FTP activo: Servidor inicia el canal de datos clásico. FTP pasivo: Cliente inicia el canal de datos. TFTP: Transferencia simple mediante UDP.&lt;/p&gt;</text>
+    </incorrectfeedback>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>&lt;p&gt;FTP activo&lt;/p&gt;</text>
+      <answer>
+        <text>Servidor inicia el canal de datos clásico</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;FTP pasivo&lt;/p&gt;</text>
+      <answer>
+        <text>Cliente inicia el canal de datos</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;TFTP&lt;/p&gt;</text>
+      <answer>
+        <text>Transferencia simple mediante UDP</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Unidad 2 - Banco nuevo/2.5 HTTP y HTTPS</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.5 HTTP y HTTPS - 01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué indica normalmente una respuesta HTTP 404?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;404 representa que el recurso solicitado no está disponible en esa ruta.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El servidor no encuentra el recurso solicitado o no revela su existencia.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;404 representa que el recurso solicitado no está disponible en esa ruta.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El servidor acepta la solicitud y devuelve el recurso correctamente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una respuesta exitosa se indica normalmente con un código 2xx, como 200.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La consulta DHCP no encontró un scope.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los códigos HTTP describen respuestas web, no resultados DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.5 HTTP y HTTPS - 02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué significa HTTP 403?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;403 expresa una denegación de acceso.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El servidor comprende la solicitud pero se niega a autorizarla.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;403 expresa una denegación de acceso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La URL se redirige permanentemente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La redirección permanente usa un código 3xx, como 301.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La respuesta contiene necesariamente un certificado vencido.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;403 no determina por sí mismo el estado de un certificado TLS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.5 HTTP y HTTPS - 03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué comprueba el cliente al validar un certificado HTTPS?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;La validación evita aceptar certificados no confiables o de otro nombre.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Confianza de la cadena, vigencia y coincidencia con el nombre.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La validación evita aceptar certificados no confiables o de otro nombre.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Que el servidor SMTP tenga un MX.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El MX de correo no es requisito para validar el certificado HTTPS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Que el router tenga DHCP relay.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;DHCP relay no demuestra la identidad del servidor HTTPS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.5 HTTP y HTTPS - 04</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Para qué sirve el encabezado HTTP Content-Type?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El receptor puede interpretar el cuerpo según su tipo declarado.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Para declarar el tipo de medios del contenido, como application/json.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El receptor puede interpretar el cuerpo según su tipo declarado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para asignar al cliente una puerta de enlace IP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La puerta de enlace se configura en red, por ejemplo mediante DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para elegir el mecanismo de autenticación SSH.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Content-Type no negocia autenticación SSH.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.5 HTTP y HTTPS - 05</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué método HTTP se utiliza habitualmente para solicitar una representación de un recurso?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;GET solicita una representación del recurso indicado.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;GET&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;GET solicita una representación del recurso indicado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;DELETE&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;DELETE solicita eliminar el recurso y no es una consulta ordinaria de lectura.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;CONNECT&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;CONNECT establece un túnel y no es el método habitual para obtener el recurso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.5 HTTP y HTTPS - 06</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Un cliente recibe una alerta porque el certificado es válido para otro nombre DNS. ¿Qué debe hacerse?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El nombre del certificado debe corresponder al host usado por el cliente.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Instalar un certificado confiable que cubra el nombre solicitado.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El nombre del certificado debe corresponder al host usado por el cliente.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Desactivar para siempre la validación del navegador.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Omitir la comprobación elimina protección frente a suplantación.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Cambiar el puerto DHCP del cliente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El puerto DHCP no modifica los nombres cubiertos por el certificado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.5 HTTP y HTTPS - 07</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué representa una respuesta HTTP 301?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El servidor informa que el recurso se ha movido y puede indicar Location.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Una redirección permanente a otra ubicación.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El servidor informa que el recurso se ha movido y puede indicar Location.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Una transferencia de correo completada.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La entrega de correo pertenece a SMTP, no al significado de HTTP 301.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Una contraseña LDAP incorrecta.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una falla de bind LDAP no define por sí misma HTTP 301.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.5 HTTP y HTTPS - 08</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos comprobaciones forman parte de validar un certificado HTTPS? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El certificado debe cubrir el nombre usado por el cliente. El certificado debe estar vigente y encadenar a una autoridad confiable. Ese lease no establece la confianza del certificado. Aceptar cualquier certificado permite posibles suplantaciones.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Comprobar el nombre solicitado&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El certificado debe cubrir el nombre usado por el cliente.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Comprobar vigencia y cadena de confianza&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El certificado debe estar vigente y encadenar a una autoridad confiable.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Verificar el lease DHCP de una impresora&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Ese lease no establece la confianza del certificado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Aceptar cualquier certificado sin revisar&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Aceptar cualquier certificado permite posibles suplantaciones.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.5 HTTP y HTTPS - 09</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos correspondencias de HTTP son correctas? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;200 indica una solicitud procesada exitosamente. 404 puede indicar que el servidor no encuentra el recurso. 403 es denegación de acceso; 301 es una redirección permanente. 301 es un código de redirección HTTP y no un resultado de SSH.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;200: respuesta exitosa&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;200 indica una solicitud procesada exitosamente.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;404: recurso no encontrado o no revelado&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;404 puede indicar que el servidor no encuentra el recurso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;403: redirección permanente&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;403 es denegación de acceso; 301 es una redirección permanente.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;301: error de autenticación SSH&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;301 es un código de redirección HTTP y no un resultado de SSH.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>2.5 HTTP y HTTPS - 10</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relaciona cada término con la función que le corresponde.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;200: Solicitud procesada exitosamente. 403: Acceso denegado. 404: Recurso no encontrado o no revelado.&lt;/p&gt;</text>
+    </generalfeedback>
+    <correctfeedback format="html">
+      <text>&lt;p&gt;Correcto. 200: Solicitud procesada exitosamente. 403: Acceso denegado. 404: Recurso no encontrado o no revelado.&lt;/p&gt;</text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text>&lt;p&gt;Alguna relación no corresponde: 200: Solicitud procesada exitosamente. 403: Acceso denegado. 404: Recurso no encontrado o no revelado. Las funciones no son intercambiables.&lt;/p&gt;</text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text>&lt;p&gt;Las relaciones son incorrectas porque se atribuyen funciones a términos que no las realizan. 200: Solicitud procesada exitosamente. 403: Acceso denegado. 404: Recurso no encontrado o no revelado.&lt;/p&gt;</text>
+    </incorrectfeedback>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>&lt;p&gt;200&lt;/p&gt;</text>
+      <answer>
+        <text>Solicitud procesada exitosamente</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;403&lt;/p&gt;</text>
+      <answer>
+        <text>Acceso denegado</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;404&lt;/p&gt;</text>
+      <answer>
+        <text>Recurso no encontrado o no revelado</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Unidad 2 - Banco nuevo/2.6 NFS</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.6 NFS - 01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué permite NFS a un cliente autorizado?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;NFS permite montar y utilizar recursos exportados.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Acceder a un sistema de archivos compartido por un servidor de red.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;NFS permite montar y utilizar recursos exportados.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Asignar direcciones IPv4 automáticamente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La asignación automática de IPv4 es una función DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Resolver nombres de dominio en direcciones.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La resolución de nombres corresponde a DNS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.6 NFS - 02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué es una exportación NFS?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;La exportación especifica qué recurso se comparte y bajo qué restricciones.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Un recurso del servidor publicado con reglas para clientes y acceso.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La exportación especifica qué recurso se comparte y bajo qué restricciones.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Un archivo adjunto MIME de correo.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un adjunto MIME es una parte del mensaje, no una exportación NFS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Una clave de host SSH.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La clave de host identifica un servidor SSH, no un recurso NFS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.6 NFS - 03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;El cliente monta NFS, pero no puede escribir; la exportación permite escritura y el usuario carece de permisos del directorio. ¿Qué revisar?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El acceso también depende de los permisos del sistema de archivos.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Identidad y permisos del directorio en el servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El acceso también depende de los permisos del sistema de archivos.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El registro MX del dominio.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;MX no determina los permisos de escritura del directorio NFS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La ruta URL /index.html.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una URL HTTP no concede permisos al usuario en NFS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.6 NFS - 04</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué hace root squashing en una exportación NFS?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Reduce el privilegio del root del cliente sobre el recurso del servidor.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Trata las solicitudes root remotas como una identidad no privilegiada según la configuración.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Reduce el privilegio del root del cliente sobre el recurso del servidor.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Convierte automáticamente todos los usuarios en root del servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Eso incrementaría privilegios y contradice la finalidad de root squashing.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Cifra automáticamente todos los archivos exportados.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El mapeo de identidad no cifra los datos por sí mismo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.6 NFS - 05</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué prueba ayuda a validar que una exportación está restringida correctamente?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Las pruebas positiva y negativa verifican la política de clientes.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Intentar el montaje desde un cliente autorizado y otro no autorizado.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Las pruebas positiva y negativa verifican la política de clientes.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Consultar únicamente el registro A del servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Resolver un nombre no comprueba las restricciones de la exportación.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Comprobar el asunto de un mensaje SMTP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El asunto del correo no verifica acceso a NFS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.6 NFS - 06</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué debe considerarse al administrar permisos NFS?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El servidor evalúa la identidad y los permisos aplicables al recurso.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;La correspondencia de identidades y los permisos del servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El servidor evalúa la identidad y los permisos aplicables al recurso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Solo el nombre mostrado en el explorador del cliente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un nombre visual no determina por sí solo la identidad evaluada por el servidor.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La versión del navegador web del usuario.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El navegador no define permisos del sistema de archivos NFS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.6 NFS - 07</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué configuración es más apropiada para un recurso NFS de solo lectura?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;La prueba confirma que el recurso no acepta cambios desde el cliente.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Exportar con acceso de solo lectura y comprobar que la escritura se deniega.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La prueba confirma que el recurso no acepta cambios desde el cliente.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Exportar en escritura a todos y confiar en que nadie modifique archivos.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La confianza informal no impide que clientes escriban.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Eliminar el registro MX de la organización.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los registros de correo no protegen un directorio NFS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.6 NFS - 08</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos controles contribuyen a restringir un recurso NFS? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;La exportación puede restringir qué clientes acceden al recurso. Los permisos del sistema de archivos también limitan el acceso. Esa regla amplía el acceso en lugar de restringirlo. Ocultar el nombre no sustituye las restricciones de acceso.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Limitar clientes en la exportación&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La exportación puede restringir qué clientes acceden al recurso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Configurar permisos adecuados sobre directorios y archivos&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los permisos del sistema de archivos también limitan el acceso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Exportar con escritura a cualquier cliente&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Esa regla amplía el acceso en lugar de restringirlo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Confiar únicamente en que el nombre del recurso sea secreto&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Ocultar el nombre no sustituye las restricciones de acceso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.6 NFS - 09</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos pruebas son útiles al verificar permisos NFS? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Confirma que los permisos permiten el uso previsto. Comprueba que la restricción realmente se aplica. El título HTTP no demuestra permisos NFS. Los permisos de archivo pueden impedir escritura aunque el montaje funcione.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Probar acceso con un usuario autorizado&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Confirma que los permisos permiten el uso previsto.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Probar denegación con un usuario o cliente no autorizado&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Comprueba que la restricción realmente se aplica.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Revisar solo el título de la página web&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El título HTTP no demuestra permisos NFS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Suponer que un montaje exitoso garantiza escritura autorizada&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los permisos de archivo pueden impedir escritura aunque el montaje funcione.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>2.6 NFS - 10</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relaciona cada término con la función que le corresponde.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Exportación: Recurso compartido con reglas de acceso. Montaje: Acceso del cliente al recurso exportado. Root squashing: Reduce privilegios del root remoto.&lt;/p&gt;</text>
+    </generalfeedback>
+    <correctfeedback format="html">
+      <text>&lt;p&gt;Correcto. Exportación: Recurso compartido con reglas de acceso. Montaje: Acceso del cliente al recurso exportado. Root squashing: Reduce privilegios del root remoto.&lt;/p&gt;</text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text>&lt;p&gt;Alguna relación no corresponde: Exportación: Recurso compartido con reglas de acceso. Montaje: Acceso del cliente al recurso exportado. Root squashing: Reduce privilegios del root remoto. Las funciones no son intercambiables.&lt;/p&gt;</text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text>&lt;p&gt;Las relaciones son incorrectas porque se atribuyen funciones a términos que no las realizan. Exportación: Recurso compartido con reglas de acceso. Montaje: Acceso del cliente al recurso exportado. Root squashing: Reduce privilegios del root remoto.&lt;/p&gt;</text>
+    </incorrectfeedback>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>&lt;p&gt;Exportación&lt;/p&gt;</text>
+      <answer>
+        <text>Recurso compartido con reglas de acceso</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;Montaje&lt;/p&gt;</text>
+      <answer>
+        <text>Acceso del cliente al recurso exportado</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;Root squashing&lt;/p&gt;</text>
+      <answer>
+        <text>Reduce privilegios del root remoto</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Unidad 2 - Banco nuevo/2.7 LDAP</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.7 LDAP - 01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué representa un DN en LDAP?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El DN ubica e identifica una entrada dentro del árbol.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El nombre distinguido que identifica una entrada en el directorio.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El DN ubica e identifica una entrada dentro del árbol.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Una dirección IP entregada por DHCP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una dirección IP no es el nombre distinguido LDAP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Una respuesta HTTP 404.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;404 es un código de estado HTTP, no una entrada de directorio.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.7 LDAP - 02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué es un bind LDAP?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El bind permite autenticar o establecer una identidad de acceso.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Una operación para establecer la identidad de la sesión con el directorio.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El bind permite autenticar o establecer una identidad de acceso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Un registro DNS que apunta al servidor web.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un registro DNS no realiza autenticación en LDAP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Una concesión de dirección IP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Las concesiones IP son gestionadas por DHCP, no mediante bind LDAP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.7 LDAP - 03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Una búsqueda LDAP apunta a ou=ventas, pero el usuario está en ou=personal y fuera de esa base. ¿Qué revisar?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;La búsqueda debe incluir la rama que contiene la entrada.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;La base y el scope de búsqueda.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La búsqueda debe incluir la rama que contiene la entrada.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El TTL de un archivo HTTP en caché.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La caché HTTP no determina el árbol recorrido por LDAP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El modo FTP activo.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El modo FTP no cambia la base de búsqueda LDAP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.7 LDAP - 04</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Para qué sirve un filtro LDAP?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El filtro limita resultados según atributos y valores.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Para seleccionar entradas que cumplan condiciones de atributos.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El filtro limita resultados según atributos y valores.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para cifrar por sí solo la conexión al directorio.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El filtro selecciona entradas; la protección de transporte requiere mecanismos como TLS.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para asignar un lease a un cliente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;LDAP no usa filtros para asignar direcciones DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.7 LDAP - 05</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Una aplicación debe consultar el directorio. ¿Qué cuenta es preferible?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El mínimo privilegio reduce el impacto de una cuenta comprometida.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Una cuenta de servicio con los permisos mínimos necesarios.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El mínimo privilegio reduce el impacto de una cuenta comprometida.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La cuenta administradora con acceso completo permanente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El acceso completo es innecesario para una consulta limitada y amplía el riesgo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La contraseña del usuario guardada en un archivo público.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Exponer credenciales permite accesos no autorizados.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.7 LDAP - 06</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué protege la confidencialidad de credenciales durante una conexión LDAP?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;TLS protege el transporte cuando se valida la identidad del servidor.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;TLS configurado y validado correctamente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;TLS protege el transporte cuando se valida la identidad del servidor.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El formato del DN por sí solo.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un DN identifica una entrada, pero no cifra credenciales.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Un filtro con el atributo uid.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un filtro selecciona entradas y no cifra la conexión.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.7 LDAP - 07</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Un bind falla después de rotar la contraseña de servicio. ¿Qué causa debe comprobarse?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Una credencial desactualizada causa rechazo de autenticación.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Si la aplicación conserva la credencial anterior.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una credencial desactualizada causa rechazo de autenticación.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Si el navegador borró la caché de imágenes.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La caché de imágenes no modifica la contraseña usada por la aplicación para bind.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Si el DNS ya no publica un registro PTR para una impresora.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Ese PTR no explica por sí mismo el uso de una contraseña obsoleta.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.7 LDAP - 08</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos elementos intervienen al buscar una entrada LDAP? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Determinan qué parte del árbol se consulta. Selecciona entradas que cumplen las condiciones indicadas. Una redirección HTTP no define la consulta LDAP. Ese rango corresponde al canal de datos FTP, no a una búsqueda LDAP.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Base y scope de búsqueda&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Determinan qué parte del árbol se consulta.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Filtro por atributos&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Selecciona entradas que cumplen las condiciones indicadas.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Código HTTP 301 de la página principal&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una redirección HTTP no define la consulta LDAP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Rango de puertos FTP pasivos&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Ese rango corresponde al canal de datos FTP, no a una búsqueda LDAP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.7 LDAP - 09</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos prácticas protegen una aplicación que consulta LDAP? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;TLS protege el transporte y permite verificar al servidor. Limita el alcance de las credenciales de la aplicación. Una credencial pública puede ser usada por terceros. Esto impide detectar algunas suplantaciones del servidor.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Validar TLS para la conexión al directorio&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;TLS protege el transporte y permite verificar al servidor.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Usar una cuenta de servicio con mínimo privilegio&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Limita el alcance de las credenciales de la aplicación.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Publicar la contraseña de bind en un repositorio&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una credencial pública puede ser usada por terceros.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Desactivar la validación del certificado permanentemente&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Esto impide detectar algunas suplantaciones del servidor.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>2.7 LDAP - 10</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relaciona cada término con la función que le corresponde.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;DN: Nombre distinguido de una entrada. Bind: Establecimiento de identidad de sesión. Filtro: Condiciones para seleccionar entradas.&lt;/p&gt;</text>
+    </generalfeedback>
+    <correctfeedback format="html">
+      <text>&lt;p&gt;Correcto. DN: Nombre distinguido de una entrada. Bind: Establecimiento de identidad de sesión. Filtro: Condiciones para seleccionar entradas.&lt;/p&gt;</text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text>&lt;p&gt;Alguna relación no corresponde: DN: Nombre distinguido de una entrada. Bind: Establecimiento de identidad de sesión. Filtro: Condiciones para seleccionar entradas. Las funciones no son intercambiables.&lt;/p&gt;</text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text>&lt;p&gt;Las relaciones son incorrectas porque se atribuyen funciones a términos que no las realizan. DN: Nombre distinguido de una entrada. Bind: Establecimiento de identidad de sesión. Filtro: Condiciones para seleccionar entradas.&lt;/p&gt;</text>
+    </incorrectfeedback>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>&lt;p&gt;DN&lt;/p&gt;</text>
+      <answer>
+        <text>Nombre distinguido de una entrada</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;Bind&lt;/p&gt;</text>
+      <answer>
+        <text>Establecimiento de identidad de sesión</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;Filtro&lt;/p&gt;</text>
+      <answer>
+        <text>Condiciones para seleccionar entradas</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Unidad 2 - Banco nuevo/2.8 SMTP, POP, IMAP y SASL</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.8 SMTP, POP, IMAP y SASL - 01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué función cumple SMTP en el correo electrónico?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;SMTP se utiliza para submission y transferencia de correo.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Enviar o transferir mensajes entre clientes y servidores o entre servidores.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SMTP se utiliza para submission y transferencia de correo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Sincronizar carpetas y estado de lectura del buzón.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Esa sincronización corresponde principalmente a IMAP, no a SMTP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Asignar al cliente su dirección IP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La asignación de IP es función de DHCP, no de SMTP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.8 SMTP, POP, IMAP y SASL - 02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué servicio conviene cuando dos dispositivos necesitan sincronizar carpetas del mismo buzón?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;IMAP permite consultar el buzón y sincronizar carpetas y estado.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;IMAP&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;IMAP permite consultar el buzón y sincronizar carpetas y estado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;TFTP&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;TFTP transfiere archivos y no sincroniza buzones de correo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;DNS&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;DNS resuelve nombres y no administra carpetas del buzón.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.8 SMTP, POP, IMAP y SASL - 03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué describe POP3?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;POP3 se orienta a recuperar mensajes; su conservación depende de la configuración.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Un protocolo de acceso que recupera mensajes y no ofrece sincronización integral de carpetas como IMAP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;POP3 se orienta a recuperar mensajes; su conservación depende de la configuración.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Un protocolo para administrar registros DNS.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los registros DNS se administran con otras herramientas y protocolos.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El mecanismo de cifrado de una sesión SSH.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;POP3 es un protocolo de correo, no el cifrado de SSH.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.8 SMTP, POP, IMAP y SASL - 04</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Para qué sirve SASL?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;SASL permite que protocolos utilicen mecanismos de autenticación compatibles.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Para proporcionar un marco de mecanismos de autenticación a protocolos de aplicación.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SASL permite que protocolos utilicen mecanismos de autenticación compatibles.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para reemplazar DNS al localizar un MX.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SASL no resuelve nombres ni publica registros MX.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para garantizar que cualquier mensaje recibido sea legítimo.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Autenticar una sesión no garantiza por sí solo la legitimidad de todo mensaje.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.8 SMTP, POP, IMAP y SASL - 05</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué puede indicar Received-SPF en un correo?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El encabezado puede registrar el resultado y el contexto de la comprobación.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El resultado de una comprobación SPF realizada por un sistema de correo.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El encabezado puede registrar el resultado y el contexto de la comprobación.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Que todos los saltos del mensaje estuvieron cifrados.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SPF comprueba autorización del servidor remitente, no el cifrado de todos los saltos.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Que el archivo adjunto no contiene malware.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SPF no analiza la seguridad de los archivos adjuntos.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.8 SMTP, POP, IMAP y SASL - 06</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Para qué se usa Content-Type en MIME?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Por ejemplo, image/png identifica una parte declarada como imagen PNG.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Para describir el tipo de contenido de una parte del mensaje.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Por ejemplo, image/png identifica una parte declarada como imagen PNG.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para cifrar automáticamente el mensaje completo.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El tipo MIME describe contenido y no cifra el mensaje.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Para asignar la contraseña del remitente.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Content-Type no autentica al remitente ni asigna contraseñas.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.8 SMTP, POP, IMAP y SASL - 07</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué riesgo presenta un SMTP open relay?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Un relay abierto puede facilitar el envío de spam y el abuso.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Permite que terceros no autorizados retransmitan correo a destinos externos.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un relay abierto puede facilitar el envío de spam y el abuso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Obliga a todos los usuarios a consultar el buzón por IMAP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La configuración de relay no obliga a utilizar IMAP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Impide que el servidor responda consultas DNS.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Ser open relay no implica que DNS deje de responder.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.8 SMTP, POP, IMAP y SASL - 08</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos afirmaciones sobre correo son correctas? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;SMTP se usa para la transferencia de correo. IMAP permite acceso y sincronización del buzón. DNS localiza servicios; no es por sí mismo el almacenamiento del buzón. SASL es un marco de autenticación, no un tipo de adjunto.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;SMTP puede transferir mensajes entre servidores&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SMTP se usa para la transferencia de correo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;IMAP puede sincronizar carpetas y estado de mensajes&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;IMAP permite acceso y sincronización del buzón.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;DNS almacena por sí mismo el contenido del buzón IMAP&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;DNS localiza servicios; no es por sí mismo el almacenamiento del buzón.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;SASL es un tipo de archivo adjunto MIME&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SASL es un marco de autenticación, no un tipo de adjunto.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.8 SMTP, POP, IMAP y SASL - 09</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos afirmaciones sobre encabezados y MIME son correctas? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Cada servidor receptor puede añadir información del salto. Puede identificar texto, imágenes u otros medios MIME. SPF no analiza la seguridad de los archivos adjuntos. Base64 es una codificación reversible, no cifrado.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Received puede registrar un salto de entrega&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Cada servidor receptor puede añadir información del salto.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Content-Type describe el tipo de una parte del mensaje&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Puede identificar texto, imágenes u otros medios MIME.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;SPF pass demuestra que un adjunto está libre de malware&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;SPF no analiza la seguridad de los archivos adjuntos.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Base64 cifra el contenido y oculta su información&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Base64 es una codificación reversible, no cifrado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>2.8 SMTP, POP, IMAP y SASL - 10</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relaciona cada término con la función que le corresponde.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;SMTP: Envío y transferencia de correo. IMAP: Consulta y sincronización de buzón. SASL: Marco de mecanismos de autenticación.&lt;/p&gt;</text>
+    </generalfeedback>
+    <correctfeedback format="html">
+      <text>&lt;p&gt;Correcto. SMTP: Envío y transferencia de correo. IMAP: Consulta y sincronización de buzón. SASL: Marco de mecanismos de autenticación.&lt;/p&gt;</text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text>&lt;p&gt;Alguna relación no corresponde: SMTP: Envío y transferencia de correo. IMAP: Consulta y sincronización de buzón. SASL: Marco de mecanismos de autenticación. Las funciones no son intercambiables.&lt;/p&gt;</text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text>&lt;p&gt;Las relaciones son incorrectas porque se atribuyen funciones a términos que no las realizan. SMTP: Envío y transferencia de correo. IMAP: Consulta y sincronización de buzón. SASL: Marco de mecanismos de autenticación.&lt;/p&gt;</text>
+    </incorrectfeedback>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>&lt;p&gt;SMTP&lt;/p&gt;</text>
+      <answer>
+        <text>Envío y transferencia de correo</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;IMAP&lt;/p&gt;</text>
+      <answer>
+        <text>Consulta y sincronización de buzón</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;SASL&lt;/p&gt;</text>
+      <answer>
+        <text>Marco de mecanismos de autenticación</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Unidad 2 - Banco nuevo/2.9 Proxy</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.9 Proxy - 01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué función cumple un forward proxy?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El proxy directo aplica políticas a solicitudes salientes de clientes.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Intermediar solicitudes de clientes hacia destinos externos.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El proxy directo aplica políticas a solicitudes salientes de clientes.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Asignar concesiones IP a los clientes.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La asignación de concesiones corresponde a DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Administrar el buzón IMAP de cada usuario.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El proxy no es por sí mismo el almacén de buzones IMAP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.9 Proxy - 02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Cuál es la función principal de un reverse proxy?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El proxy inverso actúa delante de uno o más backends.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Recibir solicitudes destinadas a un servicio y dirigirlas a servidores de origen.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El proxy inverso actúa delante de uno o más backends.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Traducir por sí solo cada registro A en un registro MX.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los tipos de registros DNS no se convierten por usar un proxy inverso.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Sustituir la autenticación del sistema operativo de todos los clientes.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un proxy inverso no reemplaza automáticamente la autenticación del sistema operativo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.9 Proxy - 03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Un proxy entrega una versión anterior de un documento y el origen ya tiene la nueva. ¿Qué conviene revisar?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Una copia almacenada puede seguir siendo considerada válida.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;La entrada en caché y sus reglas de caducidad.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una copia almacenada puede seguir siendo considerada válida.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El lease de una impresora en otra VLAN.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El lease de una impresora no determina la versión almacenada en la caché del proxy.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La clave privada SSH de cada estudiante.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Las claves SSH no determinan por sí mismas la validez de la caché HTTP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.9 Proxy - 04</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Un usuario recibe una denegación del proxy al abrir un sitio autorizado. ¿Qué debe revisar primero el administrador?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Una regla puede bloquear el destino para ese usuario o grupo.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Las reglas aplicables al usuario, grupo y destino.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una regla puede bloquear el destino para ese usuario o grupo.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Deshabilitar todos los filtros para cualquier usuario.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Eliminar todos los filtros amplía el acceso sin identificar la causa.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Borrar todos los registros MX.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los registros MX de correo no corrigen una regla de proxy.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.9 Proxy - 05</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Un reverse proxy devuelve 502 y registra que el backend configurado no escucha en el puerto indicado. ¿Qué revisar?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El proxy debe poder conectarse al destino configurado.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;La dirección, el puerto y la disponibilidad del backend.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El proxy debe poder conectarse al destino configurado.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;El asunto de los mensajes del buzón IMAP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los asuntos del correo no corrigen la conexión al backend.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;La tabla de reservas DHCP de una impresora.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una reserva de impresora no explica un puerto incorrecto del backend.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.9 Proxy - 06</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué puede hacer una política de caché del proxy?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;La política y las directivas aplicables afectan la reutilización del contenido.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;Controlar cuánto tiempo se reutiliza una respuesta almacenada.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;La política y las directivas aplicables afectan la reutilización del contenido.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Garantizar que toda respuesta antigua sea eliminada al cambiar DNS.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Cambiar DNS no invalida necesariamente los objetos de caché.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Cifrar automáticamente todos los discos del servidor.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Una política de caché no cifra los discos por sí misma.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.9 Proxy - 07</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué debe considerarse al utilizar un proxy para conexiones HTTPS?&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;El comportamiento depende de si se establece un túnel o se inspecciona el tráfico.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>&lt;p&gt;El tipo de túnel o inspección y las políticas de certificados y privacidad.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El comportamiento depende de si se establece un túnel o se inspecciona el tráfico.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Que HTTPS jamás utiliza certificados.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;HTTPS sobre TLS suele validar certificados para autenticar el servidor.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>&lt;p&gt;Que el proxy convierte HTTPS directamente en DHCP.&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;El proxy no transforma solicitudes HTTPS en concesiones DHCP.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.9 Proxy - 08</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos acciones ayudan a diagnosticar un proxy inverso con error 502? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Un destino incorrecto impide que el proxy contacte la aplicación. Los registros y las pruebas muestran si el servicio responde. Esas reservas no corrigen un puerto de backend incorrecto. Eliminar controles amplía la exposición y no demuestra la causa del 502.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Comprobar dirección y puerto del backend&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un destino incorrecto impide que el proxy contacte la aplicación.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Revisar disponibilidad y registros del backend&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Los registros y las pruebas muestran si el servicio responde.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Borrar las reservas DHCP de todas las impresoras&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Esas reservas no corrigen un puerto de backend incorrecto.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Desactivar todos los controles de acceso sin analizar&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Eliminar controles amplía la exposición y no demuestra la causa del 502.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.9 Proxy - 09</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué dos funciones pueden desempeñar proxies según su configuración? Selecciona dos.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Un forward proxy puede aplicar reglas de salida. Un reverse proxy puede dirigir tráfico a servidores de origen. Un proxy por sí solo no garantiza ausencia de malware. Asignar direcciones es función de DHCP, no del proxy por defecto.&lt;/p&gt;</text>
+    </generalfeedback>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Aplicar políticas de acceso a solicitudes de clientes&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un forward proxy puede aplicar reglas de salida.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="50" format="html">
+      <text>&lt;p&gt;Distribuir solicitudes entrantes a backends&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un reverse proxy puede dirigir tráfico a servidores de origen.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Garantizar que todos los archivos descargados estén libres de malware&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Un proxy por sí solo no garantiza ausencia de malware.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text>&lt;p&gt;Asignar automáticamente todas las direcciones IP de la LAN&lt;/p&gt;</text>
+      <feedback format="html">
+        <text>&lt;p&gt;Asignar direcciones es función de DHCP, no del proxy por defecto.&lt;/p&gt;</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>2.9 Proxy - 10</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relaciona cada término con la función que le corresponde.&lt;/p&gt;</text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Forward proxy: Intermedia solicitudes salientes de clientes. Reverse proxy: Recibe solicitudes hacia servidores de origen. Caché: Almacena respuestas reutilizables.&lt;/p&gt;</text>
+    </generalfeedback>
+    <correctfeedback format="html">
+      <text>&lt;p&gt;Correcto. Forward proxy: Intermedia solicitudes salientes de clientes. Reverse proxy: Recibe solicitudes hacia servidores de origen. Caché: Almacena respuestas reutilizables.&lt;/p&gt;</text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text>&lt;p&gt;Alguna relación no corresponde: Forward proxy: Intermedia solicitudes salientes de clientes. Reverse proxy: Recibe solicitudes hacia servidores de origen. Caché: Almacena respuestas reutilizables. Las funciones no son intercambiables.&lt;/p&gt;</text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text>&lt;p&gt;Las relaciones son incorrectas porque se atribuyen funciones a términos que no las realizan. Forward proxy: Intermedia solicitudes salientes de clientes. Reverse proxy: Recibe solicitudes hacia servidores de origen. Caché: Almacena respuestas reutilizables.&lt;/p&gt;</text>
+    </incorrectfeedback>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>&lt;p&gt;Forward proxy&lt;/p&gt;</text>
+      <answer>
+        <text>Intermedia solicitudes salientes de clientes</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;Reverse proxy&lt;/p&gt;</text>
+      <answer>
+        <text>Recibe solicitudes hacia servidores de origen</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>&lt;p&gt;Caché&lt;/p&gt;</text>
+      <answer>
+        <text>Almacena respuestas reutilizables</text>
+      </answer>
+    </subquestion>
+  </question>
+</quiz>

@@ -1,0 +1,391 @@
+$CATEGORY: $course$/Administracion de Redes/Unidad 3/Análisis y Monitoreo
+
+$CATEGORY: $course$/Administracion de Redes/Unidad 3/3.1 Protocolos de administración de red
+
+::U3-31-MC001::
+¿Cuál es el propósito principal de SNMP?
+{
+    =Administrar y supervisar dispositivos mediante MIB y OIDs # Correcto.
+    ~Asignar direcciones IP # Incorrecto.
+    ~Traducir nombres de dominio # Incorrecto.
+    ~Cifrar páginas web # Incorrecto.
+}
+
+::U3-31-VF001::SNMPv1 y SNMPv2c pueden enviar cadenas de comunidad sin cifrado. {TRUE#Las cadenas de comunidad viajan sin cifrado en esas versiones.}
+
+::U3-31-REL001::
+Relacione herramienta o concepto con su aplicación.
+{
+    =MIB Browser -> Consultar MIB y traducir OIDs
+    =NetFlow -> Analizar flujos y volúmenes
+    =Syslog -> Recibir eventos de dispositivos
+    =OID -> Identificar objetos administrados
+}
+
+::U3-31-MS001::
+Seleccione operaciones propias de SNMP.
+{
+    ~%33.3333%Get para leer variables # Correcto.
+    ~%33.3333%Set para modificar variables # Correcto.
+    ~%33.3333%Trap para informar eventos # Correcto.
+    ~%-100%ARP para traducir nombres # Incorrecto.
+}
+
+::U3-31-MC002::
+¿Qué identifica de forma única una variable MIB?
+{
+    =OID # Correcto.
+    ~Dirección MAC # Incorrecto.
+    ~Puerto TCP # Incorrecto.
+    ~Community string # Incorrecto.
+}
+
+::U3-31-VF002::El sondeo frecuente de SNMP puede aumentar el tráfico de gestión. {TRUE#El polling excesivo consume ancho de banda y CPU.}
+
+::U3-31-MC003::
+¿Qué herramienta facilita consultas SNMP visuales?
+{
+    =MIB Browser # Correcto.
+    ~Wireshark # Incorrecto.
+    ~iperf3 # Incorrecto.
+    ~rsyslog # Incorrecto.
+}
+
+::U3-31-REL002::
+Relacione variante o componente con su característica.
+{
+    =SNMPv1 -> Community strings sin cifrado
+    =SNMPv2c -> Operaciones mejoradas sin seguridad completa
+    =SNMPv3 -> Autenticación y cifrado opcionales
+    =Agente SNMP -> Responde solicitudes y genera eventos
+}
+
+::U3-31-MC004::
+¿Qué información resume un registro NetFlow?
+{
+    =Metadatos de origen, destino, puertos y volumen # Correcto.
+    ~Solo contraseñas # Incorrecto.
+    ~Solo direcciones MAC # Incorrecto.
+    ~Solo certificados TLS # Incorrecto.
+}
+
+::U3-31-MS002::
+Seleccione datos que puede aportar NetFlow.
+{
+    ~%33.3333%Dirección de origen # Correcto.
+    ~%33.3333%Dirección de destino # Correcto.
+    ~%33.3333%Volumen y paquetes # Correcto.
+    ~%-100%Contenido completo de toda aplicación # Incorrecto.
+}
+
+$CATEGORY: $course$/Administracion de Redes/Unidad 3/3.2 Bitácoras
+
+::U3-32-MC001::
+¿Cuál es la función principal de una bitácora?
+{
+    =Registrar eventos para diagnóstico y auditoría # Correcto.
+    ~Aumentar el ancho de banda # Incorrecto.
+    ~Cifrar datos # Incorrecto.
+    ~Priorizar paquetes # Incorrecto.
+}
+
+::U3-32-VF001::NTP ayuda a sincronizar la hora de dispositivos para correlacionar logs. {TRUE#Una hora coherente permite reconstruir incidentes.}
+
+::U3-32-REL001::
+Relacione la herramienta de logs con su aplicación.
+{
+    =rsyslog -> Recolección y reenvío en Unix/Linux
+    =journalctl -> Consulta de systemd-journald
+    =ELK -> Indexación y búsqueda centralizada
+    =Loki -> Logs integrados con Grafana
+}
+
+::U3-32-MS001::
+Seleccione buenas prácticas de gestión de logs.
+{
+    ~%33.3333%Rotar y comprimir registros # Correcto.
+    ~%33.3333%Sincronizar la hora # Correcto.
+    ~%33.3333%Proteger contra modificación # Correcto.
+    ~%-100%Eliminar todos los registros ante un error # Incorrecto.
+}
+
+::U3-32-MC002::
+¿Qué protocolo transporta mensajes de registro por red?
+{
+    =Syslog # Correcto.
+    ~DHCP # Incorrecto.
+    ~MPLS # Incorrecto.
+    ~LLDP # Incorrecto.
+}
+
+::U3-32-VF002::La centralización de logs permite correlacionar eventos de varios dispositivos. {TRUE#Un servidor central facilita búsqueda conjunta.}
+
+::U3-32-MC003::
+¿Qué severidad syslog es más crítica?
+{
+    =Emergencia # Correcto.
+    ~Información # Incorrecto.
+    ~Depuración # Incorrecto.
+    ~Aviso # Incorrecto.
+}
+
+::U3-32-REL002::
+Relacione el término de logs con su aplicación.
+{
+    =Facility -> Origen funcional del mensaje
+    =Severity -> Importancia del evento
+    =Retención -> Tiempo de conservación
+    =Forwarding -> Envío a servidor central
+}
+
+::U3-32-MC004::
+¿Qué evita que los logs crezcan indefinidamente?
+{
+    =Logrotate o política equivalente # Correcto.
+    ~QoS # Incorrecto.
+    ~NAT # Incorrecto.
+    ~Nmap # Incorrecto.
+}
+
+::U3-32-MS002::
+Seleccione usos válidos del análisis de bitácoras.
+{
+    ~%33.3333%Investigar inicio de sesión fallido # Correcto.
+    ~%33.3333%Documentar cambios # Correcto.
+    ~%33.3333%Reconstruir un incidente # Correcto.
+    ~%-100%Garantizar que no existe tráfico # Incorrecto.
+}
+
+$CATEGORY: $course$/Administracion de Redes/Unidad 3/3.3 Analizadores de protocolos
+
+::U3-33-MC001::
+¿Cuál es la función principal de un packet sniffer?
+{
+    =Capturar y examinar paquetes # Correcto.
+    ~Asignar direcciones IP # Incorrecto.
+    ~Generar certificados # Incorrecto.
+    ~Comprimir archivos # Incorrecto.
+}
+
+::U3-33-VF001::Wireshark puede seguir una conversación TCP y decodificar protocolos. {TRUE#Wireshark permite seguir flujos y campos.}
+
+::U3-33-REL001::
+Relacione la herramienta con su aplicación principal.
+{
+    =Wireshark -> Inspección gráfica de paquetes
+    =tcpdump -> Captura por línea de comandos
+    =Nmap -> Descubrimiento de equipos y puertos
+    =Snort -> Detección IDS
+}
+
+::U3-33-MS001::
+Seleccione usos válidos de un analizador.
+{
+    ~%33.3333%Diagnosticar retransmisiones # Correcto.
+    ~%33.3333%Verificar negociación TLS # Correcto.
+    ~%33.3333%Identificar puertos activos # Correcto.
+    ~%-100%Cambiar todas las contraseñas # Incorrecto.
+}
+
+::U3-33-MC002::
+¿Qué formato común almacena capturas de tráfico?
+{
+    =PCAP # Correcto.
+    ~PDF # Incorrecto.
+    ~CSV exclusivamente # Incorrecto.
+    ~XML LDAP # Incorrecto.
+}
+
+::U3-33-VF002::Un filtro BPF puede limitar una captura por host o puerto. {TRUE#BPF admite expresiones como host y port.}
+
+::U3-33-MC003::
+¿Qué herramienta resume conversaciones y estadísticas?
+{
+    =Wireshark # Correcto.
+    ~TFTP # Incorrecto.
+    ~LDAP # Incorrecto.
+    ~CRON # Incorrecto.
+}
+
+::U3-33-REL002::
+Relacione el tipo de escaneo con su propósito.
+{
+    =Escaneo SYN -> Reconocer puertos sin completar handshake
+    =Escaneo TCP connect -> Completar conexión TCP
+    =Escaneo UDP -> Detectar servicios UDP
+    =Modo promiscuo -> Capturar tramas visibles
+}
+
+::U3-33-MC004::
+¿Qué debe hacerse antes de capturar tráfico de terceros?
+{
+    =Obtener autorización y limitar el alcance # Correcto.
+    ~Publicar toda la captura # Incorrecto.
+    ~Capturar sin filtros # Incorrecto.
+    ~Desactivar seguridad # Incorrecto.
+}
+
+::U3-33-MS002::
+Seleccione criterios útiles para reducir una captura.
+{
+    ~%33.3333%host 192.168.10.20 # Correcto.
+    ~%33.3333%port 443 # Correcto.
+    ~%33.3333%tcp # Correcto.
+    ~%-100%delete * # Incorrecto.
+}
+
+$CATEGORY: $course$/Administracion de Redes/Unidad 3/3.4 Análisis de desempeño
+
+::U3-34-MC001::
+¿Qué representa la latencia de red?
+{
+    =Tiempo de tránsito entre puntos # Correcto.
+    ~Capacidad de almacenamiento # Incorrecto.
+    ~Número de usuarios # Incorrecto.
+    ~Método de autenticación # Incorrecto.
+}
+
+::U3-34-VF001::El jitter representa la variación temporal entre paquetes sucesivos. {TRUE#Es importante en voz y video.}
+
+::U3-34-REL001::
+Relacione la herramienta con su aplicación.
+{
+    =ping -> Medir alcance y RTT básico
+    =iperf3 -> Probar ancho de banda extremo a extremo
+    =MRTG -> Graficar tráfico histórico
+    =Zabbix -> Monitorear métricas y alertar
+}
+
+::U3-34-MS001::
+Seleccione métricas fundamentales de desempeño.
+{
+    ~%33.3333%Ancho de banda disponible # Correcto.
+    ~%33.3333%Latencia # Correcto.
+    ~%33.3333%Pérdida de paquetes # Correcto.
+    ~%-100%Resolución de pantalla # Incorrecto.
+}
+
+::U3-34-MC002::
+¿Qué mide principalmente el throughput?
+{
+    =Rendimiento efectivo observado # Correcto.
+    ~Velocidad nominal contractual # Incorrecto.
+    ~Solo configuración DNS # Incorrecto.
+    ~Solo número de usuarios # Incorrecto.
+}
+
+::U3-34-VF002::Una línea base permite comparar mediciones futuras con comportamiento normal conocido. {TRUE#Las baselines ayudan a detectar desviaciones.}
+
+::U3-34-MC003::
+¿Qué prueba principalmente ping?
+{
+    =Alcance y RTT básico # Correcto.
+    ~Velocidad máxima del disco # Incorrecto.
+    ~Logs centralizados # Incorrecto.
+    ~Política DSCP # Incorrecto.
+}
+
+::U3-34-REL002::
+Relacione síntoma y métrica.
+{
+    =RTT elevado -> Latencia alta
+    =Paquetes descartados -> Pérdida de paquetes
+    =Velocidad efectiva baja -> Throughput reducido
+    =Tiempos variables -> Jitter elevado
+}
+
+::U3-34-MC004::
+¿Qué herramienta genera carga controlada de ancho de banda?
+{
+    =iperf3 # Correcto.
+    ~journalctl # Incorrecto.
+    ~Nmap # Incorrecto.
+    ~LDAP # Incorrecto.
+}
+
+::U3-34-MS002::
+Seleccione prácticas adecuadas en una prueba de desempeño.
+{
+    ~%33.3333%Definir línea base # Correcto.
+    ~%33.3333%Documentar hora y carga # Correcto.
+    ~%33.3333%Usar carga autorizada # Correcto.
+    ~%-100%Inferir congestión por un paquete perdido # Incorrecto.
+}
+
+$CATEGORY: $course$/Administracion de Redes/Unidad 3/3.5 QoS
+
+::U3-35-MC001::
+¿Cuál es el objetivo principal de QoS?
+{
+    =Priorizar y administrar tráfico según políticas # Correcto.
+    ~Eliminar toda latencia # Incorrecto.
+    ~Aumentar velocidad física # Incorrecto.
+    ~Asignar MAC # Incorrecto.
+}
+
+::U3-35-VF001::DiffServ utiliza marcas DSCP en la cabecera IP. {TRUE#DSCP indica un comportamiento por salto.}
+
+::U3-35-REL001::
+Relacione el mecanismo QoS con su función.
+{
+    =Clasificación -> Identifica el tráfico sujeto a política
+    =Marcación -> Asigna CoS o DSCP
+    =Queueing -> Ordena paquetes en colas
+    =Policing -> Limita o descarta excedentes
+}
+
+::U3-35-MS001::
+Seleccione características válidas de una política QoS.
+{
+    ~%33.3333%Priorizar voz sobre descargas # Correcto.
+    ~%33.3333%Aplicar política extremo a extremo # Correcto.
+    ~%33.3333%Medir y ajustar # Correcto.
+    ~%-100%Dar máxima prioridad a todo # Incorrecto.
+}
+
+::U3-35-MC002::
+¿Qué campo 802.1Q soporta clasificación CoS?
+{
+    =Priority Code Point # Correcto.
+    ~TTL # Incorrecto.
+    ~Community string # Incorrecto.
+    ~Syslog facility # Incorrecto.
+}
+
+::U3-35-VF002::Shaping retrasa excedentes, mientras que policing puede descartarlos. {TRUE#Ambos limitan tasa con acciones distintas.}
+
+::U3-35-MC003::
+¿Qué modelo QoS reserva recursos explícitamente por flujo?
+{
+    =IntServ # Correcto.
+    ~DiffServ # Incorrecto.
+    ~Best Effort # Incorrecto.
+    ~NAT # Incorrecto.
+}
+
+::U3-35-REL002::
+Relacione el modelo con su comportamiento.
+{
+    =Best Effort -> Entrega sin garantías
+    =IntServ -> Reserva por flujo
+    =DiffServ -> Clasificación agregada por DSCP
+    =Shaping -> Suaviza ráfagas excedentes
+}
+
+::U3-35-MC004::
+¿Qué ayuda a detectar descartes en colas QoS?
+{
+    =Contadores de interfaz y cola # Correcto.
+    ~Ping solamente # Incorrecto.
+    ~DHCP pool # Incorrecto.
+    ~LDAP schema # Incorrecto.
+}
+
+::U3-35-MS002::
+Seleccione elementos básicos de configuración QoS.
+{
+    ~%33.3333%Clasificar voz y video # Correcto.
+    ~%33.3333%Marcar DSCP # Correcto.
+    ~%33.3333%Asignar ancho mínimo a clases críticas # Correcto.
+    ~%-100%Marcar todo como mejor esfuerzo # Incorrecto.
+}

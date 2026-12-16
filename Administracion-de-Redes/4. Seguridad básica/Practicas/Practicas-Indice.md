@@ -25,6 +25,7 @@ La plataforma debe registrarse en cada reporte. Se evaluará la comprensión del
 | 4.3 | Políticas de seguridad | [Práctica 4.3 - Políticas de Seguridad](Practica%204.3%20-%20Politicas%20de%20Seguridad.md) | 1.5 h | Política verificable |
 | 4.4 | Mecanismos físicos y lógicos | [Práctica 4.4 - Mecanismos de Seguridad](Practica%204.4%20-%20Mecanismos%20de%20Seguridad.md) | 2 h | Acceso, firewall, integridad y respaldo |
 | 4.5 | Resolución de problemas | [Práctica 4.5 - Resolución de Problemas de Seguridad](Practica%204.5%20-%20Resolucion%20de%20Problemas%20de%20Seguridad.md) | 2 h | Incidente, contención, recuperación y prevención |
+| 4.6 | Fundamentos de Wazuh | [Práctica 4.6 - Wazuh en el proyecto integrador](Practica%204.6%20-%20Wazuh%20en%20el%20proyecto%20integrador.md) | 3 h | Agente, alerta controlada e integración con el NOC |
 
 ## Roles colaborativos sugeridos
 

@@ -1,0 +1,1925 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 3/Análisis y Monitoreo</text>
+    </category>
+    <info format="html">Banco de preguntas de la Unidad 3</info>
+    <idnumber />
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 3/3.1 Protocolos de administración de red</text>
+    </category>
+    <info format="html">Reactivos del subtema 3.1 Protocolos de administración de red</info>
+    <idnumber />
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-31-MC001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Cuál es el propósito principal de SNMP?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Administrar y supervisar dispositivos mediante MIB y OIDs</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Asignar direcciones IP</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Traducir nombres de dominio</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Cifrar páginas web</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U3-31-VF001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;SNMPv1 y SNMPv2c pueden enviar cadenas de comunidad sin cifrado.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Las cadenas de comunidad viajan sin cifrado en esas versiones.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Las cadenas de comunidad viajan sin cifrado en esas versiones.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Las cadenas de comunidad viajan sin cifrado en esas versiones.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U3-31-REL001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relacione herramienta o concepto con su aplicación.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Relación correcta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>MIB Browser</text>
+      <answer>
+        <text>Consultar MIB y traducir OIDs</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>NetFlow</text>
+      <answer>
+        <text>Analizar flujos y volúmenes</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Syslog</text>
+      <answer>
+        <text>Recibir eventos de dispositivos</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>OID</text>
+      <answer>
+        <text>Identificar objetos administrados</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-31-MS001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Seleccione operaciones propias de SNMP.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione todas las respuestas correctas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Get para leer variables</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Set para modificar variables</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Trap para informar eventos</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>ARP para traducir nombres</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-31-MC002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué identifica de forma única una variable MIB?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>OID</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Dirección MAC</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Puerto TCP</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Community string</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U3-31-VF002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;El sondeo frecuente de SNMP puede aumentar el tráfico de gestión.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>El polling excesivo consume ancho de banda y CPU.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>El polling excesivo consume ancho de banda y CPU.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>El polling excesivo consume ancho de banda y CPU.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-31-MC003</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué herramienta facilita consultas SNMP visuales?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>MIB Browser</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wireshark</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>iperf3</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>rsyslog</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U3-31-REL002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relacione variante o componente con su característica.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Relación correcta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>SNMPv1</text>
+      <answer>
+        <text>Community strings sin cifrado</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>SNMPv2c</text>
+      <answer>
+        <text>Operaciones mejoradas sin seguridad completa</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>SNMPv3</text>
+      <answer>
+        <text>Autenticación y cifrado opcionales</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Agente SNMP</text>
+      <answer>
+        <text>Responde solicitudes y genera eventos</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-31-MC004</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué información resume un registro NetFlow?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Metadatos de origen, destino, puertos y volumen</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Solo contraseñas</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Solo direcciones MAC</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Solo certificados TLS</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-31-MS002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Seleccione datos que puede aportar NetFlow.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione todas las respuestas correctas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Dirección de origen</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Dirección de destino</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Volumen y paquetes</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Contenido completo de toda aplicación</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 3/3.2 Bitácoras</text>
+    </category>
+    <info format="html">Reactivos del subtema 3.2 Bitácoras</info>
+    <idnumber />
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-32-MC001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Cuál es la función principal de una bitácora?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Registrar eventos para diagnóstico y auditoría</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Aumentar el ancho de banda</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Cifrar datos</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Priorizar paquetes</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U3-32-VF001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;NTP ayuda a sincronizar la hora de dispositivos para correlacionar logs.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Una hora coherente permite reconstruir incidentes.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Una hora coherente permite reconstruir incidentes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Una hora coherente permite reconstruir incidentes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U3-32-REL001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relacione la herramienta de logs con su aplicación.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Relación correcta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>rsyslog</text>
+      <answer>
+        <text>Recolección y reenvío en Unix/Linux</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>journalctl</text>
+      <answer>
+        <text>Consulta de systemd-journald</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>ELK</text>
+      <answer>
+        <text>Indexación y búsqueda centralizada</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Loki</text>
+      <answer>
+        <text>Logs integrados con Grafana</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-32-MS001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Seleccione buenas prácticas de gestión de logs.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione todas las respuestas correctas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Rotar y comprimir registros</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Sincronizar la hora</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Proteger contra modificación</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Eliminar todos los registros ante un error</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-32-MC002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué protocolo transporta mensajes de registro por red?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Syslog</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>DHCP</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>MPLS</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>LLDP</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U3-32-VF002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;La centralización de logs permite correlacionar eventos de varios dispositivos.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Un servidor central facilita búsqueda conjunta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Un servidor central facilita búsqueda conjunta.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Un servidor central facilita búsqueda conjunta.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-32-MC003</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué severidad syslog es más crítica?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Emergencia</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Información</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Depuración</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Aviso</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U3-32-REL002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relacione el término de logs con su aplicación.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Relación correcta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Facility</text>
+      <answer>
+        <text>Origen funcional del mensaje</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Severity</text>
+      <answer>
+        <text>Importancia del evento</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Retención</text>
+      <answer>
+        <text>Tiempo de conservación</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Forwarding</text>
+      <answer>
+        <text>Envío a servidor central</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-32-MC004</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué evita que los logs crezcan indefinidamente?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Logrotate o política equivalente</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>QoS</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>NAT</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Nmap</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-32-MS002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Seleccione usos válidos del análisis de bitácoras.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione todas las respuestas correctas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Investigar inicio de sesión fallido</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Documentar cambios</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Reconstruir un incidente</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Garantizar que no existe tráfico</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 3/3.3 Analizadores de protocolos</text>
+    </category>
+    <info format="html">Reactivos del subtema 3.3 Analizadores de protocolos</info>
+    <idnumber />
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-33-MC001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Cuál es la función principal de un packet sniffer?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Capturar y examinar paquetes</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Asignar direcciones IP</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Generar certificados</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Comprimir archivos</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U3-33-VF001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Wireshark puede seguir una conversación TCP y decodificar protocolos.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Wireshark permite seguir flujos y campos.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Wireshark permite seguir flujos y campos.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Wireshark permite seguir flujos y campos.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U3-33-REL001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relacione la herramienta con su aplicación principal.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Relación correcta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Wireshark</text>
+      <answer>
+        <text>Inspección gráfica de paquetes</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>tcpdump</text>
+      <answer>
+        <text>Captura por línea de comandos</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Nmap</text>
+      <answer>
+        <text>Descubrimiento de equipos y puertos</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Snort</text>
+      <answer>
+        <text>Detección IDS</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-33-MS001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Seleccione usos válidos de un analizador.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione todas las respuestas correctas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Diagnosticar retransmisiones</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Verificar negociación TLS</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Identificar puertos activos</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Cambiar todas las contraseñas</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-33-MC002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué formato común almacena capturas de tráfico?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>PCAP</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>PDF</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>CSV exclusivamente</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>XML LDAP</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U3-33-VF002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Un filtro BPF puede limitar una captura por host o puerto.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>BPF admite expresiones como host y port.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>BPF admite expresiones como host y port.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>BPF admite expresiones como host y port.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-33-MC003</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué herramienta resume conversaciones y estadísticas?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Wireshark</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>TFTP</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>LDAP</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>CRON</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U3-33-REL002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relacione el tipo de escaneo con su propósito.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Relación correcta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Escaneo SYN</text>
+      <answer>
+        <text>Reconocer puertos sin completar handshake</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Escaneo TCP connect</text>
+      <answer>
+        <text>Completar conexión TCP</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Escaneo UDP</text>
+      <answer>
+        <text>Detectar servicios UDP</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Modo promiscuo</text>
+      <answer>
+        <text>Capturar tramas visibles</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-33-MC004</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué debe hacerse antes de capturar tráfico de terceros?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Obtener autorización y limitar el alcance</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Publicar toda la captura</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Capturar sin filtros</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Desactivar seguridad</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-33-MS002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Seleccione criterios útiles para reducir una captura.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione todas las respuestas correctas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>host 192.168.10.20</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>port 443</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>tcp</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>delete *</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 3/3.4 Análisis de desempeño</text>
+    </category>
+    <info format="html">Reactivos del subtema 3.4 Análisis de desempeño</info>
+    <idnumber />
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-34-MC001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué representa la latencia de red?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Tiempo de tránsito entre puntos</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Capacidad de almacenamiento</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Número de usuarios</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Método de autenticación</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U3-34-VF001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;El jitter representa la variación temporal entre paquetes sucesivos.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Es importante en voz y video.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Es importante en voz y video.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Es importante en voz y video.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U3-34-REL001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relacione la herramienta con su aplicación.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Relación correcta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>ping</text>
+      <answer>
+        <text>Medir alcance y RTT básico</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>iperf3</text>
+      <answer>
+        <text>Probar ancho de banda extremo a extremo</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>MRTG</text>
+      <answer>
+        <text>Graficar tráfico histórico</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Zabbix</text>
+      <answer>
+        <text>Monitorear métricas y alertar</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-34-MS001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Seleccione métricas fundamentales de desempeño.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione todas las respuestas correctas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Ancho de banda disponible</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Latencia</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Pérdida de paquetes</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Resolución de pantalla</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-34-MC002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué mide principalmente el throughput?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Rendimiento efectivo observado</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Velocidad nominal contractual</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Solo configuración DNS</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Solo número de usuarios</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U3-34-VF002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Una línea base permite comparar mediciones futuras con comportamiento normal conocido.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Las baselines ayudan a detectar desviaciones.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Las baselines ayudan a detectar desviaciones.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Las baselines ayudan a detectar desviaciones.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-34-MC003</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué prueba principalmente ping?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Alcance y RTT básico</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Velocidad máxima del disco</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Logs centralizados</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Política DSCP</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U3-34-REL002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relacione síntoma y métrica.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Relación correcta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>RTT elevado</text>
+      <answer>
+        <text>Latencia alta</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Paquetes descartados</text>
+      <answer>
+        <text>Pérdida de paquetes</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Velocidad efectiva baja</text>
+      <answer>
+        <text>Throughput reducido</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Tiempos variables</text>
+      <answer>
+        <text>Jitter elevado</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-34-MC004</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué herramienta genera carga controlada de ancho de banda?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>iperf3</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>journalctl</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Nmap</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>LDAP</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-34-MS002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Seleccione prácticas adecuadas en una prueba de desempeño.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione todas las respuestas correctas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Definir línea base</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Documentar hora y carga</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Usar carga autorizada</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Inferir congestión por un paquete perdido</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 3/3.5 QoS</text>
+    </category>
+    <info format="html">Reactivos del subtema 3.5 QoS</info>
+    <idnumber />
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-35-MC001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Cuál es el objetivo principal de QoS?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Priorizar y administrar tráfico según políticas</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Eliminar toda latencia</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Aumentar velocidad física</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Asignar MAC</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U3-35-VF001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;DiffServ utiliza marcas DSCP en la cabecera IP.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>DSCP indica un comportamiento por salto.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>DSCP indica un comportamiento por salto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>DSCP indica un comportamiento por salto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U3-35-REL001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relacione el mecanismo QoS con su función.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Relación correcta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Clasificación</text>
+      <answer>
+        <text>Identifica el tráfico sujeto a política</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Marcación</text>
+      <answer>
+        <text>Asigna CoS o DSCP</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Queueing</text>
+      <answer>
+        <text>Ordena paquetes en colas</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Policing</text>
+      <answer>
+        <text>Limita o descarta excedentes</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-35-MS001</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Seleccione características válidas de una política QoS.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione todas las respuestas correctas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Priorizar voz sobre descargas</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Aplicar política extremo a extremo</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Medir y ajustar</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Dar máxima prioridad a todo</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-35-MC002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué campo 802.1Q soporta clasificación CoS?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Priority Code Point</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>TTL</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Community string</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Syslog facility</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U3-35-VF002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Shaping retrasa excedentes, mientras que policing puede descartarlos.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Ambos limitan tasa con acciones distintas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Ambos limitan tasa con acciones distintas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Ambos limitan tasa con acciones distintas.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-35-MC003</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué modelo QoS reserva recursos explícitamente por flujo?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>IntServ</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>DiffServ</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Best Effort</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>NAT</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U3-35-REL002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Relacione el modelo con su comportamiento.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Relación correcta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Best Effort</text>
+      <answer>
+        <text>Entrega sin garantías</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>IntServ</text>
+      <answer>
+        <text>Reserva por flujo</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>DiffServ</text>
+      <answer>
+        <text>Clasificación agregada por DSCP</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Shaping</text>
+      <answer>
+        <text>Suaviza ráfagas excedentes</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-35-MC004</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;¿Qué ayuda a detectar descartes en colas QoS?&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione una respuesta.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Contadores de interfaz y cola</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ping solamente</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>DHCP pool</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>LDAP schema</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U3-35-MS002</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Seleccione elementos básicos de configuración QoS.&lt;/p&gt;</text>
+    </questiontext>
+    <hidden>0</hidden>
+    <generalfeedback format="html">
+      <text>Seleccione todas las respuestas correctas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Clasificar voz y video</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Marcar DSCP</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Asignar ancho mínimo a clases críticas</text>
+      <feedback format="html">
+        <text>Correcto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Marcar todo como mejor esfuerzo</text>
+      <feedback format="html">
+        <text>Incorrecto.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

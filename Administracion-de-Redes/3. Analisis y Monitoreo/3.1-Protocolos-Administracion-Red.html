@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.5.57">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>protocolos-administracion-red</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="3.1-Protocolos-Administracion-Red_files/libs/clipboard/clipboard.min.js"></script>
+<script src="3.1-Protocolos-Administracion-Red_files/libs/quarto-html/quarto.js"></script>
+<script src="3.1-Protocolos-Administracion-Red_files/libs/quarto-html/popper.min.js"></script>
+<script src="3.1-Protocolos-Administracion-Red_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="3.1-Protocolos-Administracion-Red_files/libs/quarto-html/anchor.min.js"></script>
+<link href="3.1-Protocolos-Administracion-Red_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="3.1-Protocolos-Administracion-Red_files/libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="3.1-Protocolos-Administracion-Red_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="3.1-Protocolos-Administracion-Red_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="3.1-Protocolos-Administracion-Red_files/libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="protocolos-de-administración-de-red" class="level1">
+<h1>3.1 Protocolos de Administración de Red</h1>
+<section id="descripción" class="level2">
+<h2 class="anchored" data-anchor-id="descripción">Descripción</h2>
+<p>Los <strong>protocolos de administración de red</strong> son estándares que permiten <strong>recopilar información</strong> de dispositivos de red (routers, switches, servidores, impresoras) de forma centralizada y automatizada. Sin estos protocolos, el administrador tendría que conectarse manualmente a cada dispositivo para obtener métricas, configuraciones y estado.</p>
+<p><strong>Problema sin protocolos de administración:</strong></p>
+<pre><code>Administrador necesita saber uso de CPU de 50 routers
+→ SSH a router 1, ejecutar "show processes cpu"
+→ SSH a router 2, ejecutar "show processes cpu"
+→ ... (repetir 48 veces más)
+→ Tiempo invertido: 2-3 horas
+→ Imposible monitorear en tiempo real</code></pre>
+<p><strong>Solución con protocolos de administración:</strong></p>
+<pre><code>Sistema de monitoreo consulta vía SNMP a los 50 routers cada 30 segundos
+→ Datos recopilados automáticamente
+→ Gráficas históricas generadas
+→ Alertas si CPU &gt;80%
+→ Dashboard en tiempo real
+→ Tiempo del administrador: 0 (automatizado)</code></pre>
+</section>
+<section id="protocolos-principales" class="level2">
+<h2 class="anchored" data-anchor-id="protocolos-principales">Protocolos Principales</h2>
+<section id="snmp-simple-network-management-protocol" class="level3">
+<h3 class="anchored" data-anchor-id="snmp-simple-network-management-protocol">1. SNMP (Simple Network Management Protocol)</h3>
+<p><strong>Puerto:</strong> UDP 161 (queries), UDP 162 (traps)<br>
+<strong>RFC:</strong> 1157 (SNMPv1), 1901-1908 (SNMPv2), 3410-3418 (SNMPv3)</p>
+<p>SNMP es el <strong>estándar de facto</strong> para monitoreo de dispositivos de red. Permite: - ✅ Leer valores (GET): CPU, RAM, interfaces, uptime - ✅ Modificar configuración (SET): Cambiar configuración remotamente - ✅ Recibir notificaciones (TRAP): Alertas cuando ocurren eventos</p>
+<section id="arquitectura-snmp" class="level4">
+<h4 class="anchored" data-anchor-id="arquitectura-snmp">Arquitectura SNMP</h4>
+<pre><code>┌─────────────────────────────────────────────────────────────────┐
+│                   SNMP Manager (NMS)                             │
+│              Network Management System                           │
+│  - Prometheus                                                    │
+│  - Zabbix                                                        │
+│  - PRTG                                                          │
+│  - Nagios                                                        │
+│  - LibreNMS                                                      │
+│                                                                   │
+│  Puerto UDP 162 (recibe TRAPS) ◄──┐                             │
+└──────────────┬──────────────────────┼───────────────────────────┘
+               │                      │
+               │ UDP 161              │ UDP 162
+               │ (Polling)            │ (Traps)
+               │                      │
+               ▼                      │
+┌──────────────────────────────────────┼───────────────────────────┐
+│           SNMP Agents                │                           │
+│                                      │                           │
+│  ┌─────────────┐  ┌─────────────┐  ┌┴────────────┐             │
+│  │   Router    │  │   Switch    │  │   Servidor  │             │
+│  │  SNMP Agent │  │  SNMP Agent │  │  snmpd      │             │
+│  │  Puerto 161 │  │  Puerto 161 │  │  Puerto 161 │             │
+│  └─────────────┘  └─────────────┘  └─────────────┘             │
+│                                                                   │
+│  Cada dispositivo expone:                                        │
+│  - OIDs (Object Identifiers)                                     │
+│  - MIBs (Management Information Base)                            │
+│  - Valores actuales de métricas                                  │
+└───────────────────────────────────────────────────────────────────┘</code></pre>
+</section>
+<section id="versiones-de-snmp" class="level4">
+<h4 class="anchored" data-anchor-id="versiones-de-snmp">Versiones de SNMP</h4>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 9%">
+<col style="width: 20%">
+<col style="width: 27%">
+<col style="width: 16%">
+<col style="width: 9%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Versión</th>
+<th>Año</th>
+<th>Seguridad</th>
+<th>Autenticación</th>
+<th>Cifrado</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>SNMPv1</strong></td>
+<td>1988</td>
+<td>❌ Ninguna</td>
+<td>Community string (plaintext)</td>
+<td>❌ No</td>
+<td>⚠️ Legacy</td>
+</tr>
+<tr class="even">
+<td><strong>SNMPv2c</strong></td>
+<td>1993</td>
+<td>❌ Ninguna</td>
+<td>Community string (plaintext)</td>
+<td>❌ No</td>
+<td>✅ Común</td>
+</tr>
+<tr class="odd">
+<td><strong>SNMPv3</strong></td>
+<td>1998</td>
+<td>✅ Sí</td>
+<td>User-based (username/password)</td>
+<td>✅ DES/AES</td>
+<td>✅ Recomendado</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Community String</strong>: Contraseña compartida (como “public” para lectura, “private” para escritura)</p>
+<p><strong>⚠️ ADVERTENCIA SNMPv1/v2c:</strong></p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Community string viaja en texto plano</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Captura con tcpdump muestra:</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="ex">tcpdump</span> <span class="at">-A</span> <span class="at">-i</span> eth0 port 161</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Output:</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="co"># ...community...public...sysDescr...</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co">#     ↑ Contraseña visible ❌</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="mib-management-information-base" class="level4">
+<h4 class="anchored" data-anchor-id="mib-management-information-base">MIB (Management Information Base)</h4>
+<p>MIB es una <strong>base de datos jerárquica</strong> que define qué información puede ser consultada en un dispositivo.</p>
+<p><strong>Estructura de OID (Object Identifier):</strong></p>
+<pre><code>                         iso(1)
+                           │
+                    ┌──────┴──────┐
+                    │             │
+                 org(3)       identified-organization(3)
+                    │
+                 dod(6)
+                    │
+                internet(1)
+                    │
+        ┌───────────┼───────────┬────────────┐
+        │           │           │            │
+    mgmt(2)     private(4)   security(5)  snmpv2(6)
+        │           │
+     mib-2(1)   enterprises(1)
+        │           │
+    ┌───┴───┐   ┌──┴───┐
+ system(1) interfaces(2) cisco(9) ...
+    │
+ sysDescr(1)
+ sysUpTime(3)
+ sysContact(4)
+
+OID Completo: .1.3.6.1.2.1.1.1
+              │ │ │ │ │ │ │ └─ sysDescr
+              │ │ │ │ │ │ └─── system
+              │ │ │ │ │ └───── mib-2
+              │ │ │ │ └─────── mgmt
+              │ │ │ └───────── internet
+              │ │ └─────────── dod
+              │ └───────────── org
+              └─────────────── iso</code></pre>
+<p><strong>OIDs Comunes (MIB-II):</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 19%">
+<col style="width: 30%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>OID</th>
+<th>Nombre</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>.1.3.6.1.2.1.1.1.0</td>
+<td>sysDescr</td>
+<td>Descripción del sistema</td>
+</tr>
+<tr class="even">
+<td>.1.3.6.1.2.1.1.3.0</td>
+<td>sysUpTime</td>
+<td>Tiempo desde último reinicio (timeticks)</td>
+</tr>
+<tr class="odd">
+<td>.1.3.6.1.2.1.1.5.0</td>
+<td>sysName</td>
+<td>Hostname del dispositivo</td>
+</tr>
+<tr class="even">
+<td>.1.3.6.1.2.1.1.6.0</td>
+<td>sysLocation</td>
+<td>Ubicación física</td>
+</tr>
+<tr class="odd">
+<td>.1.3.6.1.2.1.2.1.0</td>
+<td>ifNumber</td>
+<td>Número de interfaces de red</td>
+</tr>
+<tr class="even">
+<td>.1.3.6.1.2.1.2.2.1.2</td>
+<td>ifDescr</td>
+<td>Descripción de interfaz</td>
+</tr>
+<tr class="odd">
+<td>.1.3.6.1.2.1.2.2.1.5</td>
+<td>ifSpeed</td>
+<td>Velocidad de interfaz (bps)</td>
+</tr>
+<tr class="even">
+<td>.1.3.6.1.2.1.2.2.1.8</td>
+<td>ifOperStatus</td>
+<td>Estado operacional (up/down)</td>
+</tr>
+<tr class="odd">
+<td>.1.3.6.1.2.1.2.2.1.10</td>
+<td>ifInOctets</td>
+<td>Bytes recibidos</td>
+</tr>
+<tr class="even">
+<td>.1.3.6.1.2.1.2.2.1.16</td>
+<td>ifOutOctets</td>
+<td>Bytes enviados</td>
+</tr>
+<tr class="odd">
+<td>.1.3.6.1.4.1.2021.11.9.0</td>
+<td>ssCpuUser</td>
+<td>% CPU usuario (UCD-SNMP-MIB)</td>
+</tr>
+<tr class="even">
+<td>.1.3.6.1.4.1.2021.4.5.0</td>
+<td>memTotalReal</td>
+<td>RAM total (KB)</td>
+</tr>
+<tr class="odd">
+<td>.1.3.6.1.4.1.2021.4.6.0</td>
+<td>memAvailReal</td>
+<td>RAM disponible (KB)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ejemplo de consulta SNMP:</strong></p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Obtener descripción del sistema</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpget</span> <span class="at">-v2c</span> <span class="at">-c</span> public 192.168.1.1 .1.3.6.1.2.1.1.1.0</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Output:</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="co"># SNMPv2-MIB::sysDescr.0 = STRING: Linux router 5.15.0-56-generic #62-Ubuntu SMP x86_64</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Obtener tabla de interfaces</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpwalk</span> <span class="at">-v2c</span> <span class="at">-c</span> public 192.168.1.1 .1.3.6.1.2.1.2.2.1.2</span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Output:</span></span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="co"># IF-MIB::ifDescr.1 = STRING: lo</span></span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a><span class="co"># IF-MIB::ifDescr.2 = STRING: eth0</span></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="co"># IF-MIB::ifDescr.3 = STRING: wlan0</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="operaciones-snmp" class="level4">
+<h4 class="anchored" data-anchor-id="operaciones-snmp">Operaciones SNMP</h4>
+<p><strong>1. GET</strong> - Obtener valor de un OID específico</p>
+<div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpget</span> <span class="at">-v2c</span> <span class="at">-c</span> public 192.168.1.1 sysUpTime.0</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Respuesta:</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="co"># DISMAN-EVENT-MIB::sysUpTimeInstance = Timeticks: (123456789) 14 days, 6:56:07.89</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>2. GETNEXT</strong> - Obtener siguiente OID en el árbol</p>
+<div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpgetnext</span> <span class="at">-v2c</span> <span class="at">-c</span> public 192.168.1.1 system</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Devuelve el primer OID dentro del subárbol "system"</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>3. GETBULK</strong> - Obtener múltiples OIDs (más eficiente que GETNEXT repetido)</p>
+<div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpbulkget</span> <span class="at">-v2c</span> <span class="at">-c</span> public <span class="at">-Cn0</span> <span class="at">-Cr10</span> 192.168.1.1 ifDescr</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="co"># -Cn0: No-repeaters (0 = ninguno)</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="co"># -Cr10: Max-repetitions (obtener 10 OIDs)</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>4. WALK</strong> - Recorrer todo un subárbol</p>
+<div class="sourceCode" id="cb10"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Obtener TODAS las interfaces</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpwalk</span> <span class="at">-v2c</span> <span class="at">-c</span> public 192.168.1.1 interfaces</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Devuelve cientos de OIDs: ifDescr, ifSpeed, ifInOctets, etc.</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>5. SET</strong> - Modificar valor (requiere community de escritura)</p>
+<div class="sourceCode" id="cb11"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Cambiar sysLocation</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpset</span> <span class="at">-v2c</span> <span class="at">-c</span> private 192.168.1.1 sysLocation.0 s <span class="st">"Datacenter Piso 3"</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="co"># -c private: Community de escritura</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="co"># s: Tipo STRING</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Otros tipos: i (integer), u (unsigned), t (timeticks), a (IP address)</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>6. TRAP/INFORM</strong> - Notificaciones asíncronas del agente al manager</p>
+<pre><code>Dispositivo detecta evento crítico:
+- Interface caída
+- Temperatura alta
+- Login fallido
+- Energía perdida
+
+→ Envía TRAP a NMS inmediatamente (sin esperar polling)
+→ NMS recibe alerta en tiempo real</code></pre>
+<p><strong>Diferencia TRAP vs INFORM:</strong> - <strong>TRAP</strong>: Fire-and-forget (UDP, no confirmación) - <strong>INFORM</strong>: Requiere ACK del NMS (más confiable, más overhead)</p>
+</section>
+<section id="configuración-de-snmp-en-linux" class="level4">
+<h4 class="anchored" data-anchor-id="configuración-de-snmp-en-linux">Configuración de SNMP en Linux</h4>
+<p><strong>Instalar net-snmp:</strong></p>
+<div class="sourceCode" id="cb13"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Ubuntu/Debian</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt install snmpd snmp <span class="at">-y</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Rocky Linux</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> dnf install net-snmp net-snmp-utils <span class="at">-y</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Configurar snmpd (agente):</strong></p>
+<div class="sourceCode" id="cb14"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> nano /etc/snmp/snmpd.conf</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Configuración básica (SNMPv2c):</strong></p>
+<div class="sourceCode" id="cb15"><pre class="sourceCode conf code-with-copy"><code class="sourceCode toml"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># /etc/snmp/snmpd.conf</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Community de solo lectura</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="dt">rocommunity</span> <span class="dt">public</span> <span class="dt">localhost</span></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="dt">rocommunity</span> <span class="dt">public</span> <span class="dt">192.168.1.0</span><span class="er">/</span><span class="dt">24</span></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Community de escritura (CUIDADO)</span></span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a><span class="dt">rwcommunity</span> <span class="dt">private</span> <span class="dt">localhost</span></span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Información del sistema</span></span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a><span class="dt">syslocation</span> <span class="dt">"Datacenter - Rack 42"</span></span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a><span class="dt">syscontact</span> <span class="dt">Admin</span> <span class="er">&lt;</span><span class="dt">admin</span><span class="er">@</span><span class="dt">ejemplo.com</span><span class="er">&gt;</span></span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Escuchar en todas las interfaces</span></span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a><span class="dt">agentaddress</span> <span class="dt">udp</span><span class="er">:</span><span class="dt">161</span></span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a><span class="co"># Deshabilitar com2sec por defecto (seguridad)</span></span>
+<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a><span class="co"># com2sec notConfigUser  default       public</span></span>
+<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a><span class="co"># Habilitar acceso a todo el árbol MIB</span></span>
+<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a><span class="dt">view</span>    <span class="dt">systemview</span>    <span class="dt">included</span>   <span class="dt">.1</span></span>
+<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a><span class="co"># Logs</span></span>
+<span id="cb15-24"><a href="#cb15-24" aria-hidden="true" tabindex="-1"></a><span class="dt">dlmod</span> <span class="dt">cmaX</span> <span class="er">/</span><span class="dt">usr</span><span class="er">/</span><span class="dt">lib</span><span class="er">/</span><span class="dt">x86_64-linux-gnu</span><span class="er">/</span><span class="dt">libnetsnmpmibs.so</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Configuración segura (SNMPv3):</strong></p>
+<div class="sourceCode" id="cb16"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Crear usuario SNMPv3</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> net-snmp-create-v3-user <span class="at">-ro</span> <span class="at">-A</span> authpassword <span class="at">-X</span> privpassword <span class="at">-a</span> SHA <span class="at">-x</span> AES snmpuser</span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Esto crea entrada en /var/lib/snmp/snmpd.conf:</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a><span class="co"># createUser snmpuser SHA "authpassword" AES "privpassword"</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb17"><pre class="sourceCode conf code-with-copy"><code class="sourceCode toml"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># /etc/snmp/snmpd.conf - SNMPv3</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Escuchar en UDP 161</span></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="dt">agentaddress</span> <span class="dt">udp</span><span class="er">:</span><span class="dt">161</span></span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Definir vista (qué OIDs puede ver)</span></span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a><span class="dt">view</span> <span class="dt">systemview</span> <span class="dt">included</span> <span class="dt">.1</span></span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Grupo con acceso de lectura</span></span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="dt">rouser</span> <span class="dt">snmpuser</span> <span class="dt">authPriv</span> <span class="dt">-V</span> <span class="dt">systemview</span></span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a><span class="co"># syslocation y syscontact</span></span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a><span class="dt">syslocation</span> <span class="dt">"Datacenter Principal"</span></span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a><span class="dt">syscontact</span> <span class="dt">"NOC &lt;noc@ejemplo.com&gt;"</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Iniciar servicio:</strong></p>
+<div class="sourceCode" id="cb18"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Iniciar snmpd</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl enable snmpd <span class="at">--now</span></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Verificar que escucha en puerto 161</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> ss <span class="at">-ulnp</span> <span class="kw">|</span> <span class="fu">grep</span> 161</span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Firewall (Rocky Linux)</span></span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> firewall-cmd <span class="at">--permanent</span> <span class="at">--add-port</span><span class="op">=</span>161/udp</span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> firewall-cmd <span class="at">--reload</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Probar SNMP localmente:</strong></p>
+<div class="sourceCode" id="cb19"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co"># SNMPv2c</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpwalk</span> <span class="at">-v2c</span> <span class="at">-c</span> public localhost system</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a><span class="co"># SNMPv3</span></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpget</span> <span class="at">-v3</span> <span class="at">-l</span> authPriv <span class="at">-u</span> snmpuser <span class="at">-a</span> SHA <span class="at">-A</span> authpassword <span class="at">-x</span> AES <span class="at">-X</span> privpassword localhost sysDescr.0</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="snmp-con-prometheus" class="level4">
+<h4 class="anchored" data-anchor-id="snmp-con-prometheus">SNMP con Prometheus</h4>
+<p><strong>Usar snmp_exporter:</strong></p>
+<div class="sourceCode" id="cb20"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Descargar snmp_exporter</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="fu">wget</span> https://github.com/prometheus/snmp_exporter/releases/download/v0.21.0/snmp_exporter-0.21.0.linux-amd64.tar.gz</span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a><span class="fu">tar</span> xvf snmp_exporter-0.21.0.linux-amd64.tar.gz</span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> snmp_exporter-0.21.0.linux-amd64</span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Ejecutar</span></span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a><span class="ex">./snmp_exporter</span> <span class="at">--config.file</span><span class="op">=</span>snmp.yml</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Configurar Prometheus para scrape:</strong></p>
+<div class="sourceCode" id="cb21"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># prometheus.yml</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a><span class="fu">scrape_configs</span><span class="kw">:</span></span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="fu">job_name</span><span class="kw">:</span><span class="at"> </span><span class="st">'snmp'</span></span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">static_configs</span><span class="kw">:</span></span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="fu">targets</span><span class="kw">:</span></span>
+<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">-</span><span class="at"> </span><span class="fl">192.168.1.1</span><span class="co">  # Router</span></span>
+<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">-</span><span class="at"> </span><span class="fl">192.168.1.2</span><span class="co">  # Switch</span></span>
+<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">-</span><span class="at"> </span><span class="fl">192.168.1.10</span><span class="co"> # Servidor</span></span>
+<span id="cb21-10"><a href="#cb21-10" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">metrics_path</span><span class="kw">:</span><span class="at"> /snmp</span></span>
+<span id="cb21-11"><a href="#cb21-11" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">params</span><span class="kw">:</span></span>
+<span id="cb21-12"><a href="#cb21-12" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="fu">module</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">if_mib</span><span class="kw">]</span><span class="co">  # Módulo para interfaces</span></span>
+<span id="cb21-13"><a href="#cb21-13" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">relabel_configs</span><span class="kw">:</span></span>
+<span id="cb21-14"><a href="#cb21-14" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="fu">source_labels</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">__address__</span><span class="kw">]</span></span>
+<span id="cb21-15"><a href="#cb21-15" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="fu">target_label</span><span class="kw">:</span><span class="at"> __param_target</span></span>
+<span id="cb21-16"><a href="#cb21-16" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="fu">source_labels</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">__param_target</span><span class="kw">]</span></span>
+<span id="cb21-17"><a href="#cb21-17" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="fu">target_label</span><span class="kw">:</span><span class="at"> instance</span></span>
+<span id="cb21-18"><a href="#cb21-18" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="fu">target_label</span><span class="kw">:</span><span class="at"> __address__</span></span>
+<span id="cb21-19"><a href="#cb21-19" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="fu">replacement</span><span class="kw">:</span><span class="at"> localhost:9116</span><span class="co">  # snmp_exporter address</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>PromQL queries útiles:</strong></p>
+<pre class="promql"><code># Tráfico de red por interfaz (bytes/segundo)
+rate(ifHCInOctets[5m]) * 8  # Convertir a bits/s
+
+# Interfaces caídas
+ifOperStatus == 2  # 1=up, 2=down
+
+# CPU de dispositivo
+ssCpuRawUser / 100</code></pre>
+</section>
+</section>
+<section id="netflow-sflow-ipfix" class="level3">
+<h3 class="anchored" data-anchor-id="netflow-sflow-ipfix">2. NetFlow / sFlow / IPFIX</h3>
+<p><strong>Propósito:</strong> Análisis de <strong>flujos de red</strong> (quién habla con quién, cuánto tráfico, qué aplicación).</p>
+<p>Un <strong>flujo</strong> es una secuencia de paquetes con mismas características: - IP origen - IP destino - Puerto origen - Puerto destino - Protocolo (TCP/UDP)</p>
+<section id="netflow-cisco" class="level4">
+<h4 class="anchored" data-anchor-id="netflow-cisco">NetFlow (Cisco)</h4>
+<p><strong>Versiones:</strong> - <strong>NetFlow v5</strong>: Antigua, limitada (solo IPv4, no VLAN tags) - <strong>NetFlow v9</strong>: Flexible, templates, extensible - <strong>IPFIX</strong>: Estándar IETF (RFC 7011) basado en NetFlow v9</p>
+<p><strong>Arquitectura:</strong></p>
+<pre><code>┌─────────────────────────────────────────────────────────────────┐
+│                    Router / Switch                               │
+│                                                                   │
+│  ┌──────────────┐                                                │
+│  │  Traffic     │   Analiza paquetes que pasan                   │
+│  │  Passing     │   Identifica flujos                            │
+│  └──────┬───────┘                                                │
+│         │                                                         │
+│         ▼                                                         │
+│  ┌──────────────┐                                                │
+│  │ NetFlow      │   Agrega flujos                                │
+│  │ Cache        │   Mantiene contadores                          │
+│  └──────┬───────┘                                                │
+│         │                                                         │
+│         │ Exporta cada X segundos o cuando cache llena           │
+│         │                                                         │
+│         ▼                                                         │
+│  ┌──────────────┐                                                │
+│  │ NetFlow      │   Envía registros UDP                          │
+│  │ Exporter     │   Puerto 2055 (NetFlow)                        │
+│  └──────┬───────┘   Puerto 6343 (sFlow)                          │
+└─────────┼─────────────────────────────────────────────────────────┘
+          │
+          │ UDP
+          │
+          ▼
+┌─────────────────────────────────────────────────────────────────┐
+│              NetFlow Collector                                   │
+│  - nfdump                                                        │
+│  - ntopng                                                        │
+│  - ElastiFlow                                                    │
+│  - pmacct                                                        │
+│                                                                   │
+│  Almacena flujos históricos                                      │
+│  Genera reportes:                                                │
+│  - Top talkers (quién usa más bandwidth)                         │
+│  - Top protocols (HTTP, SSH, P2P)                                │
+│  - Top conversations (pares IP origen-destino)                   │
+│  - Análisis de anomalías (DDoS, escaneos)                        │
+└───────────────────────────────────────────────────────────────────┘</code></pre>
+<p><strong>Registro de flujo NetFlow:</strong></p>
+<pre><code>Flujo #1:
+  Src IP: 192.168.1.50
+  Dst IP: 8.8.8.8
+  Src Port: 54321
+  Dst Port: 53
+  Protocol: UDP
+  Packets: 2
+  Bytes: 120
+  Start Time: 14:30:15
+  End Time: 14:30:15
+  → Consulta DNS</code></pre>
+</section>
+<section id="sflow-inmon" class="level4">
+<h4 class="anchored" data-anchor-id="sflow-inmon">sFlow (InMon)</h4>
+<p><strong>Diferencia con NetFlow:</strong> - <strong>NetFlow</strong>: Analiza TODOS los paquetes (CPU intensivo) - <strong>sFlow</strong>: Muestreo estadístico (1 de cada N paquetes, menor overhead)</p>
+<p><strong>Uso típico:</strong> - sFlow: Switches de alto throughput (10G, 40G, 100G) - NetFlow: Routers, análisis forense detallado</p>
+</section>
+<section id="configurar-netflow-en-linux-softflowd" class="level4">
+<h4 class="anchored" data-anchor-id="configurar-netflow-en-linux-softflowd">Configurar NetFlow en Linux (softflowd)</h4>
+<div class="sourceCode" id="cb25"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Instalar softflowd</span></span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt install softflowd <span class="at">-y</span></span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Configurar</span></span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> nano /etc/default/softflowd</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb26"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="co"># /etc/default/softflowd</span></span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a><span class="va">INTERFACE</span><span class="op">=</span>eth0</span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a><span class="va">OPTIONS</span><span class="op">=</span><span class="st">"-n 192.168.1.100:2055 -v 9"</span></span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a><span class="co"># -n: NetFlow collector IP:puerto</span></span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a><span class="co"># -v 9: NetFlow version 9</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb27"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Iniciar</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl enable softflowd <span class="at">--now</span></span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Verificar</span></span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl status softflowd</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="analizar-netflow-con-nfdump" class="level4">
+<h4 class="anchored" data-anchor-id="analizar-netflow-con-nfdump">Analizar NetFlow con nfdump</h4>
+<p><strong>Instalar nfdump:</strong></p>
+<div class="sourceCode" id="cb28"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt install nfdump <span class="at">-y</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Recolectar flujos:</strong></p>
+<div class="sourceCode" id="cb29"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Iniciar collector</span></span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a><span class="ex">nfcapd</span> <span class="at">-w</span> <span class="at">-D</span> <span class="at">-l</span> /var/cache/nfdump <span class="at">-p</span> 2055</span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a><span class="co"># -w: Actualizar archivo cada 5 minutos</span></span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a><span class="co"># -D: Modo daemon</span></span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a><span class="co"># -l: Directorio de almacenamiento</span></span>
+<span id="cb29-7"><a href="#cb29-7" aria-hidden="true" tabindex="-1"></a><span class="co"># -p: Puerto de escucha</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Analizar flujos:</strong></p>
+<div class="sourceCode" id="cb30"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Top 10 IPs que más tráfico generan</span></span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a><span class="ex">nfdump</span> <span class="at">-R</span> /var/cache/nfdump <span class="at">-s</span> srcip <span class="at">-n</span> 10</span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Output:</span></span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Top 10 Source IP Addresses:</span></span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a><span class="co"># 192.168.1.50    1.2 GB</span></span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a><span class="co"># 192.168.1.100   850 MB</span></span>
+<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a><span class="co"># 192.168.1.25    600 MB</span></span>
+<span id="cb30-9"><a href="#cb30-9" aria-hidden="true" tabindex="-1"></a><span class="co"># ...</span></span>
+<span id="cb30-10"><a href="#cb30-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-11"><a href="#cb30-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Top protocolos</span></span>
+<span id="cb30-12"><a href="#cb30-12" aria-hidden="true" tabindex="-1"></a><span class="ex">nfdump</span> <span class="at">-R</span> /var/cache/nfdump <span class="at">-s</span> protocol <span class="at">-n</span> 10</span>
+<span id="cb30-13"><a href="#cb30-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-14"><a href="#cb30-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Flujos hacia puerto 22 (SSH)</span></span>
+<span id="cb30-15"><a href="#cb30-15" aria-hidden="true" tabindex="-1"></a><span class="ex">nfdump</span> <span class="at">-R</span> /var/cache/nfdump <span class="st">'dst port 22'</span></span>
+<span id="cb30-16"><a href="#cb30-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-17"><a href="#cb30-17" aria-hidden="true" tabindex="-1"></a><span class="co"># Tráfico de una IP específica</span></span>
+<span id="cb30-18"><a href="#cb30-18" aria-hidden="true" tabindex="-1"></a><span class="ex">nfdump</span> <span class="at">-R</span> /var/cache/nfdump <span class="st">'src ip 192.168.1.50'</span></span>
+<span id="cb30-19"><a href="#cb30-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-20"><a href="#cb30-20" aria-hidden="true" tabindex="-1"></a><span class="co"># Flujos mayores a 1MB</span></span>
+<span id="cb30-21"><a href="#cb30-21" aria-hidden="true" tabindex="-1"></a><span class="ex">nfdump</span> <span class="at">-R</span> /var/cache/nfdump <span class="st">'bytes &gt; 1000000'</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="ntopng-netflow-gui" class="level4">
+<h4 class="anchored" data-anchor-id="ntopng-netflow-gui">ntopng (NetFlow GUI)</h4>
+<p><strong>Instalar ntopng:</strong></p>
+<div class="sourceCode" id="cb31"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Agregar repositorio</span></span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a><span class="fu">wget</span> https://packages.ntop.org/apt-stable/22.04/all/apt-ntop-stable.deb</span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> dpkg <span class="at">-i</span> apt-ntop-stable.deb</span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt update</span>
+<span id="cb31-5"><a href="#cb31-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb31-6"><a href="#cb31-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Instalar</span></span>
+<span id="cb31-7"><a href="#cb31-7" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt install ntopng <span class="at">-y</span></span>
+<span id="cb31-8"><a href="#cb31-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb31-9"><a href="#cb31-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Configurar</span></span>
+<span id="cb31-10"><a href="#cb31-10" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> nano /etc/ntopng/ntopng.conf</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb32"><pre class="sourceCode conf code-with-copy"><code class="sourceCode toml"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="co"># /etc/ntopng/ntopng.conf</span></span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a><span class="dt">-i</span><span class="op">=</span><span class="dt">eth0</span>                       <span class="co"># Interfaz a monitorear</span></span>
+<span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a><span class="dt">-w</span><span class="op">=</span><span class="dv">3000</span>                       <span class="co"># Puerto web UI</span></span>
+<span id="cb32-5"><a href="#cb32-5" aria-hidden="true" tabindex="-1"></a><span class="dt">--community</span>                   <span class="co"># Versión community (gratis)</span></span>
+<span id="cb32-6"><a href="#cb32-6" aria-hidden="true" tabindex="-1"></a><span class="dt">--disable-login</span>               <span class="co"># Sin login (desarrollo)</span></span>
+<span id="cb32-7"><a href="#cb32-7" aria-hidden="true" tabindex="-1"></a><span class="dt">--zmq</span><span class="op">=</span><span class="dt">tcp</span><span class="er">://</span><span class="dt">127.0.0.1</span><span class="er">:</span><span class="dt">5556</span>   <span class="co"># ZMQ endpoint</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb33"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Iniciar</span></span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl enable ntopng <span class="at">--now</span></span>
+<span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb33-4"><a href="#cb33-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Acceder a web UI</span></span>
+<span id="cb33-5"><a href="#cb33-5" aria-hidden="true" tabindex="-1"></a><span class="co"># http://servidor:3000</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Características de ntopng:</strong> - ✅ Dashboard en tiempo real - ✅ Top talkers, protocolos, flujos - ✅ Alertas configurables - ✅ DPI (Deep Packet Inspection) para identificar aplicaciones - ✅ Exportar datos a InfluxDB/Prometheus</p>
+</section>
+</section>
+<section id="ipfix-ip-flow-information-export" class="level3">
+<h3 class="anchored" data-anchor-id="ipfix-ip-flow-information-export">3. IPFIX (IP Flow Information Export)</h3>
+<p><strong>RFC:</strong> 7011<br>
+<strong>Puerto:</strong> UDP 4739</p>
+<p>IPFIX es el <strong>estándar IETF</strong> sucesor de NetFlow v9. Funcionalidad casi idéntica, pero: - ✅ Protocolo estandarizado (no propietario de Cisco) - ✅ Soporta SCTP (además de UDP/TCP) - ✅ Templates más flexibles</p>
+<p><strong>Soporte:</strong> - Cisco, Juniper, Huawei (mayoría de vendors) - Wireshark (decodifica IPFIX) - Collectores: nfcapd, pmacct, Elastic Flow</p>
+</section>
+</section>
+<section id="comparación-de-protocolos" class="level2">
+<h2 class="anchored" data-anchor-id="comparación-de-protocolos">Comparación de Protocolos</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 36%">
+<col style="width: 13%">
+<col style="width: 34%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Característica</th>
+<th>SNMP</th>
+<th>NetFlow/IPFIX</th>
+<th>sFlow</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Propósito</strong></td>
+<td>Estado de dispositivo</td>
+<td>Análisis de flujos</td>
+<td>Análisis de flujos</td>
+</tr>
+<tr class="even">
+<td><strong>Overhead</strong></td>
+<td>Bajo (polling periódico)</td>
+<td>Medio (todos los flujos)</td>
+<td>Bajo (muestreo)</td>
+</tr>
+<tr class="odd">
+<td><strong>Granularidad</strong></td>
+<td>Agregado (total de interfaz)</td>
+<td>Por flujo (5-tuple)</td>
+<td>Por paquete (muestreado)</td>
+</tr>
+<tr class="even">
+<td><strong>Vendors</strong></td>
+<td>Universal</td>
+<td>Cisco, Juniper, otros</td>
+<td>HP, Arista, otros</td>
+</tr>
+<tr class="odd">
+<td><strong>Datos</strong></td>
+<td>Contadores, estado</td>
+<td>Flujos IP</td>
+<td>Paquetes raw muestreados</td>
+</tr>
+<tr class="even">
+<td><strong>CPU en dispositivo</strong></td>
+<td>Bajo</td>
+<td>Alto</td>
+<td>Bajo</td>
+</tr>
+<tr class="odd">
+<td><strong>Casos de uso</strong></td>
+<td>Uptime, CPU, RAM, tráfico total</td>
+<td>Detección DDoS, top talkers</td>
+<td>Switches 10G+</td>
+</tr>
+<tr class="even">
+<td><strong>Puerto</strong></td>
+<td>UDP 161/162</td>
+<td>UDP 2055</td>
+<td>UDP 6343</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="casos-de-uso-prácticos" class="level2">
+<h2 class="anchored" data-anchor-id="casos-de-uso-prácticos">Casos de Uso Prácticos</h2>
+<section id="caso-1-identificar-usuario-que-consume-todo-el-ancho-de-banda" class="level3">
+<h3 class="anchored" data-anchor-id="caso-1-identificar-usuario-que-consume-todo-el-ancho-de-banda">Caso 1: Identificar usuario que consume todo el ancho de banda</h3>
+<p><strong>Problema:</strong> Internet lento en oficina</p>
+<p><strong>Con SNMP:</strong></p>
+<div class="sourceCode" id="cb34"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Ver tráfico total de interfaz WAN</span></span>
+<span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpget</span> <span class="at">-v2c</span> <span class="at">-c</span> public router ifHCInOctets.2</span>
+<span id="cb34-3"><a href="#cb34-3" aria-hidden="true" tabindex="-1"></a><span class="co"># → 95 Mbps de 100 Mbps (95% saturación)</span></span>
+<span id="cb34-4"><a href="#cb34-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Pero NO sabemos QUIÉN lo está usando ❌</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Con NetFlow:</strong></p>
+<div class="sourceCode" id="cb35"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Top talkers</span></span>
+<span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a><span class="ex">nfdump</span> <span class="at">-R</span> /var/cache/nfdump <span class="at">-s</span> srcip <span class="at">-n</span> 10</span>
+<span id="cb35-3"><a href="#cb35-3" aria-hidden="true" tabindex="-1"></a><span class="co"># → 192.168.1.77: 85 Mbps ✅ (encontrado)</span></span>
+<span id="cb35-4"><a href="#cb35-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb35-5"><a href="#cb35-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Qué está descargando</span></span>
+<span id="cb35-6"><a href="#cb35-6" aria-hidden="true" tabindex="-1"></a><span class="ex">nfdump</span> <span class="at">-R</span> /var/cache/nfdump <span class="st">'src ip 192.168.1.77'</span> <span class="at">-s</span> dstport</span>
+<span id="cb35-7"><a href="#cb35-7" aria-hidden="true" tabindex="-1"></a><span class="co"># → Puerto 51413 (BitTorrent) ✅</span></span>
+<span id="cb35-8"><a href="#cb35-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb35-9"><a href="#cb35-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Solución: Bloquear P2P en firewall o QoS</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="caso-2-detectar-escaneo-de-red-port-scan" class="level3">
+<h3 class="anchored" data-anchor-id="caso-2-detectar-escaneo-de-red-port-scan">Caso 2: Detectar escaneo de red (port scan)</h3>
+<p><strong>Con NetFlow:</strong></p>
+<div class="sourceCode" id="cb36"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Flujos con muchos puertos destino diferentes</span></span>
+<span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a><span class="ex">nfdump</span> <span class="at">-R</span> /var/cache/nfdump <span class="at">-s</span> srcip/dstport <span class="at">-n</span> 100 <span class="kw">|</span> <span class="fu">grep</span> <span class="st">"192.168.1"</span></span>
+<span id="cb36-3"><a href="#cb36-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-4"><a href="#cb36-4" aria-hidden="true" tabindex="-1"></a><span class="co"># IP 192.168.1.88 contacta puertos 1-65535 en múltiples hosts</span></span>
+<span id="cb36-5"><a href="#cb36-5" aria-hidden="true" tabindex="-1"></a><span class="co"># → Nmap scan detectado ✅</span></span>
+<span id="cb36-6"><a href="#cb36-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-7"><a href="#cb36-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Ver detalles</span></span>
+<span id="cb36-8"><a href="#cb36-8" aria-hidden="true" tabindex="-1"></a><span class="ex">nfdump</span> <span class="at">-R</span> /var/cache/nfdump <span class="st">'src ip 192.168.1.88'</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="caso-3-análisis-forense-de-brecha-de-seguridad" class="level3">
+<h3 class="anchored" data-anchor-id="caso-3-análisis-forense-de-brecha-de-seguridad">Caso 3: Análisis forense de brecha de seguridad</h3>
+<p><strong>Pregunta:</strong> ¿Qué datos fueron exfiltrados?</p>
+<p><strong>Con NetFlow histórico:</strong></p>
+<div class="sourceCode" id="cb37"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Flujos salientes de servidor comprometido en ventana de tiempo</span></span>
+<span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a><span class="ex">nfdump</span> <span class="at">-R</span> /var/cache/nfdump <span class="at">-T</span> <span class="dt">\</span></span>
+<span id="cb37-3"><a href="#cb37-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">'src ip 192.168.1.200 and dst net not 192.168.0.0/16'</span> <span class="dt">\</span></span>
+<span id="cb37-4"><a href="#cb37-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">-t</span> 2026/04/01.14:00:00-2026/04/01.16:00:00</span>
+<span id="cb37-5"><a href="#cb37-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb37-6"><a href="#cb37-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Detecta:</span></span>
+<span id="cb37-7"><a href="#cb37-7" aria-hidden="true" tabindex="-1"></a><span class="co"># - 500 MB enviados a IP en Rusia (datos exfiltrados) ✅</span></span>
+<span id="cb37-8"><a href="#cb37-8" aria-hidden="true" tabindex="-1"></a><span class="co"># - Puerto destino 443 (HTTPS, difícil de detectar en firewall)</span></span>
+<span id="cb37-9"><a href="#cb37-9" aria-hidden="true" tabindex="-1"></a><span class="co"># - Duración: 45 minutos</span></span>
+<span id="cb37-10"><a href="#cb37-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb37-11"><a href="#cb37-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Respuesta a incidente:</span></span>
+<span id="cb37-12"><a href="#cb37-12" aria-hidden="true" tabindex="-1"></a><span class="co"># - Bloquear IP atacante</span></span>
+<span id="cb37-13"><a href="#cb37-13" aria-hidden="true" tabindex="-1"></a><span class="co"># - Analizar logs de servidor</span></span>
+<span id="cb37-14"><a href="#cb37-14" aria-hidden="true" tabindex="-1"></a><span class="co"># - Identificar vulnerabilidad explotada</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="caso-4-monitoreo-de-sla-service-level-agreement" class="level3">
+<h3 class="anchored" data-anchor-id="caso-4-monitoreo-de-sla-service-level-agreement">Caso 4: Monitoreo de SLA (Service Level Agreement)</h3>
+<p><strong>Requerimiento:</strong> Web debe estar disponible &gt;99.9%</p>
+<p><strong>Con SNMP + Prometheus:</strong></p>
+<div class="sourceCode" id="cb38"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="co"># prometheus.yml - Blackbox exporter</span></span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a><span class="kw">-</span><span class="at"> </span><span class="fu">job_name</span><span class="kw">:</span><span class="at"> </span><span class="st">'web-sla'</span></span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">metrics_path</span><span class="kw">:</span><span class="at"> /probe</span></span>
+<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">params</span><span class="kw">:</span></span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">module</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">http_2xx</span><span class="kw">]</span></span>
+<span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">static_configs</span><span class="kw">:</span></span>
+<span id="cb38-7"><a href="#cb38-7" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> </span><span class="fu">targets</span><span class="kw">:</span></span>
+<span id="cb38-8"><a href="#cb38-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> https://app.ejemplo.com</span></span>
+<span id="cb38-9"><a href="#cb38-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">relabel_configs</span><span class="kw">:</span></span>
+<span id="cb38-10"><a href="#cb38-10" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> </span><span class="fu">source_labels</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">__address__</span><span class="kw">]</span></span>
+<span id="cb38-11"><a href="#cb38-11" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="fu">target_label</span><span class="kw">:</span><span class="at"> __param_target</span></span>
+<span id="cb38-12"><a href="#cb38-12" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> </span><span class="fu">target_label</span><span class="kw">:</span><span class="at"> __address__</span></span>
+<span id="cb38-13"><a href="#cb38-13" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="fu">replacement</span><span class="kw">:</span><span class="at"> blackbox-exporter:9115</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<pre class="promql"><code># Uptime percentage últimos 30 días
+avg_over_time(probe_success[30d]) * 100
+
+# Alerta si uptime &lt;99.9%</code></pre>
+<p><strong>Dashboard de Grafana:</strong> - SLA actual: 99.95% ✅ - Downtime total: 21 minutos (objetivo: &lt;43 minutos/mes) - Incidentes: 3 (detalles en logs)</p>
+</section>
+</section>
+<section id="integración-con-stack-de-monitoreo" class="level2">
+<h2 class="anchored" data-anchor-id="integración-con-stack-de-monitoreo">Integración con Stack de Monitoreo</h2>
+<section id="stack-completo-con-prometheus" class="level3">
+<h3 class="anchored" data-anchor-id="stack-completo-con-prometheus">Stack completo con Prometheus</h3>
+<pre><code>┌─────────────────────────────────────────────────────────────────┐
+│                         Grafana                                  │
+│              Visualización y Dashboards                          │
+└──────────────────────┬───────────────────────────────────────────┘
+                       │
+                       │ Query PromQL
+                       │
+┌──────────────────────▼───────────────────────────────────────────┐
+│                      Prometheus                                  │
+│                    Time-Series Database                          │
+│                                                                   │
+│  ┌─────────────────────────────────────────────────────────┐    │
+│  │ Métricas almacenadas:                                   │    │
+│  │ - snmp_ifHCInOctets (tráfico de red)                    │    │
+│  │ - node_cpu_seconds_total (CPU)                          │    │
+│  │ - node_memory_MemAvailable_bytes (RAM)                  │    │
+│  │ - probe_success (uptime de servicios)                   │    │
+│  └─────────────────────────────────────────────────────────┘    │
+└──────────────────────┬───────────────────────────────────────────┘
+                       │
+                       │ Scrape metrics cada 30s
+                       │
+      ┌────────────────┼────────────────┬─────────────────┐
+      │                │                │                 │
+      ▼                ▼                ▼                 ▼
+┌──────────┐  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐
+│  snmp_   │  │   node_      │  │  blackbox_   │  │  netflow_    │
+│ exporter │  │  exporter    │  │  exporter    │  │  exporter    │
+│(SNMP dev)│  │ (Linux host) │  │  (Probes)    │  │ (Flow data)  │
+└────┬─────┘  └──────┬───────┘  └──────┬───────┘  └──────┬───────┘
+     │               │                 │                 │
+     │ SNMP          │ Metrics         │ HTTP            │ NetFlow
+     │ UDP 161       │ /proc, /sys     │ probes          │ UDP 2055
+     │               │                 │                 │
+     ▼               ▼                 ▼                 ▼
+┌─────────┐    ┌──────────┐    ┌────────────┐    ┌──────────┐
+│ Router/ │    │ Servidor │    │  Website   │    │  Router  │
+│ Switch  │    │  Linux   │    │  externo   │    │ (NetFlow)│
+└─────────┘    └──────────┘    └────────────┘    └──────────┘</code></pre>
+</section>
+<section id="dashboards-recomendados" class="level3">
+<h3 class="anchored" data-anchor-id="dashboards-recomendados">Dashboards recomendados</h3>
+<p><strong>Grafana Dashboard IDs:</strong> - <strong>11074</strong>: Node Exporter Full (Linux host) - <strong>1860</strong>: Node Exporter (simple) - <strong>7991</strong>: SNMP Interface Stats - <strong>11169</strong>: Interface Traffic (NetFlow) - <strong>13665</strong>: Blackbox Exporter (uptime)</p>
+</section>
+</section>
+<section id="mejores-prácticas" class="level2">
+<h2 class="anchored" data-anchor-id="mejores-prácticas">Mejores Prácticas</h2>
+<section id="seguridad" class="level3">
+<h3 class="anchored" data-anchor-id="seguridad">Seguridad</h3>
+<ol type="1">
+<li><p><strong>Usar SNMPv3</strong> en producción</p>
+<ul>
+<li>❌ SNMPv1/v2c: Community strings en plaintext</li>
+<li>✅ SNMPv3: Autenticación + cifrado (authPriv)</li>
+</ul></li>
+<li><p><strong>Limitar acceso SNMP</strong></p>
+<div class="sourceCode" id="cb41"><pre class="sourceCode conf code-with-copy"><code class="sourceCode toml"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="co"># /etc/snmp/snmpd.conf</span></span>
+<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Solo desde red de monitoreo</span></span>
+<span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a><span class="dt">rocommunity</span> <span class="dt">public</span> <span class="dt">10.0.100.0</span><span class="er">/</span><span class="dt">24</span></span>
+<span id="cb41-4"><a href="#cb41-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-5"><a href="#cb41-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Firewall</span></span>
+<span id="cb41-6"><a href="#cb41-6" aria-hidden="true" tabindex="-1"></a><span class="dt">sudo</span> <span class="dt">ufw</span> <span class="dt">allow</span> <span class="dt">from</span> <span class="dt">10.0.100.0</span><span class="er">/</span><span class="dt">24</span> <span class="dt">to</span> <span class="dt">any</span> <span class="dt">port</span> <span class="dt">161</span> <span class="dt">proto</span> <span class="dt">udp</span></span>
+<span id="cb41-7"><a href="#cb41-7" aria-hidden="true" tabindex="-1"></a><span class="dt">sudo</span> <span class="dt">ufw</span> <span class="dt">deny</span> <span class="dt">161</span><span class="er">/</span><span class="dt">udp</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div></li>
+<li><p><strong>Community strings fuertes</strong></p>
+<div class="sourceCode" id="cb42"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Malo</span></span>
+<span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a><span class="ex">rocommunity</span> public</span>
+<span id="cb42-3"><a href="#cb42-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb42-4"><a href="#cb42-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Bueno</span></span>
+<span id="cb42-5"><a href="#cb42-5" aria-hidden="true" tabindex="-1"></a><span class="ex">rocommunity</span> <span class="st">"Zx9!kL2mP7@qR4s"</span> 10.0.100.0/24</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div></li>
+<li><p><strong>Deshabilitar SET</strong> si no es necesario</p>
+<div class="sourceCode" id="cb43"><pre class="sourceCode conf code-with-copy"><code class="sourceCode toml"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Solo lectura, NO escritura</span></span>
+<span id="cb43-2"><a href="#cb43-2" aria-hidden="true" tabindex="-1"></a><span class="co"># NO poner: rwcommunity</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div></li>
+</ol>
+</section>
+<section id="performance" class="level3">
+<h3 class="anchored" data-anchor-id="performance">Performance</h3>
+<ol type="1">
+<li><p><strong>Frecuencia de polling SNMP</strong></p>
+<ul>
+<li>Interfaces de red: 30-60 segundos</li>
+<li>CPU/RAM: 1-5 minutos</li>
+<li>Uptime/sysDescr: 5-15 minutos</li>
+</ul></li>
+<li><p><strong>Usar GETBULK</strong> en lugar de múltiples GET</p>
+<div class="sourceCode" id="cb44"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Lento: 100 GET requests</span></span>
+<span id="cb44-2"><a href="#cb44-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="dt">{</span><span class="dv">1</span><span class="dt">..</span><span class="dv">100</span><span class="dt">}</span><span class="kw">;</span> <span class="cf">do</span> <span class="ex">snmpget</span> ...<span class="kw">;</span> <span class="cf">done</span></span>
+<span id="cb44-3"><a href="#cb44-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb44-4"><a href="#cb44-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Rápido: 1 GETBULK request</span></span>
+<span id="cb44-5"><a href="#cb44-5" aria-hidden="true" tabindex="-1"></a><span class="ex">snmpbulkget</span> <span class="at">-Cr100</span> ...</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div></li>
+<li><p><strong>NetFlow sampling</strong></p>
+<pre><code># 1:1 (todos los paquetes) → Alto CPU
+# 1:100 (1 de cada 100) → Menor CPU, suficiente para análisis</code></pre></li>
+</ol>
+</section>
+<section id="retención-de-datos" class="level3">
+<h3 class="anchored" data-anchor-id="retención-de-datos">Retención de datos</h3>
+<div class="sourceCode" id="cb46"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Prometheus retention</span></span>
+<span id="cb46-2"><a href="#cb46-2" aria-hidden="true" tabindex="-1"></a><span class="fu">global</span><span class="kw">:</span></span>
+<span id="cb46-3"><a href="#cb46-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">scrape_interval</span><span class="kw">:</span><span class="at"> 30s</span></span>
+<span id="cb46-4"><a href="#cb46-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">evaluation_interval</span><span class="kw">:</span><span class="at"> 30s</span></span>
+<span id="cb46-5"><a href="#cb46-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-6"><a href="#cb46-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Retener métricas por 90 días</span></span>
+<span id="cb46-7"><a href="#cb46-7" aria-hidden="true" tabindex="-1"></a><span class="at">--storage.tsdb.retention.time=90d</span></span>
+<span id="cb46-8"><a href="#cb46-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-9"><a href="#cb46-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Límite de disco</span></span>
+<span id="cb46-10"><a href="#cb46-10" aria-hidden="true" tabindex="-1"></a><span class="at">--storage.tsdb.retention.size=100GB</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>NetFlow retention:</strong></p>
+<div class="sourceCode" id="cb47"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="co"># nfcapd - Rotar archivos cada 5 minutos</span></span>
+<span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Comprimir archivos antiguos</span></span>
+<span id="cb47-3"><a href="#cb47-3" aria-hidden="true" tabindex="-1"></a><span class="fu">find</span> /var/cache/nfdump <span class="at">-name</span> <span class="st">"nfcapd.*"</span> <span class="at">-mtime</span> +30 <span class="at">-exec</span> gzip {} <span class="dt">\;</span></span>
+<span id="cb47-4"><a href="#cb47-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb47-5"><a href="#cb47-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Eliminar archivos &gt;90 días</span></span>
+<span id="cb47-6"><a href="#cb47-6" aria-hidden="true" tabindex="-1"></a><span class="fu">find</span> /var/cache/nfdump <span class="at">-name</span> <span class="st">"nfcapd.*.gz"</span> <span class="at">-mtime</span> +90 <span class="at">-delete</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+</section>
+<section id="recursos-y-referencias" class="level2">
+<h2 class="anchored" data-anchor-id="recursos-y-referencias">Recursos y Referencias</h2>
+<section id="software" class="level3">
+<h3 class="anchored" data-anchor-id="software">Software</h3>
+<ul>
+<li><strong>Net-SNMP</strong>: http://www.net-snmp.org/</li>
+<li><strong>Prometheus SNMP Exporter</strong>: https://github.com/prometheus/snmp_exporter</li>
+<li><strong>nfdump</strong>: https://github.com/phaag/nfdump</li>
+<li><strong>ntopng</strong>: https://www.ntop.org/</li>
+<li><strong>pmacct</strong>: http://www.pmacct.net/</li>
+</ul>
+</section>
+<section id="mibs-y-oids" class="level3">
+<h3 class="anchored" data-anchor-id="mibs-y-oids">MIBs y OIDs</h3>
+<ul>
+<li><strong>IANA SMI Network Management Parameters</strong>: https://www.iana.org/assignments/smi-numbers/</li>
+<li><strong>Circitor OID Repository</strong>: http://www.circitor.fr/Mibs/</li>
+<li><strong>MIB Browser online</strong>: https://www.mibdepot.com/</li>
+</ul>
+</section>
+<section id="rfcs" class="level3">
+<h3 class="anchored" data-anchor-id="rfcs">RFCs</h3>
+<ul>
+<li><strong>RFC 1157</strong>: SNMP (v1)</li>
+<li><strong>RFC 3411-3418</strong>: SNMPv3</li>
+<li><strong>RFC 3954</strong>: Cisco NetFlow v9</li>
+<li><strong>RFC 7011</strong>: IPFIX Protocol Specification</li>
+<li><strong>RFC 3176</strong>: sFlow Specification</li>
+</ul>
+</section>
+<section id="documentación" class="level3">
+<h3 class="anchored" data-anchor-id="documentación">Documentación</h3>
+<ul>
+<li><strong>Prometheus Monitoring</strong>: https://prometheus.io/docs/</li>
+<li><strong>Grafana Dashboards</strong>: https://grafana.com/grafana/dashboards/</li>
+<li><strong>Net-SNMP Tutorial</strong>: http://www.net-snmp.org/tutorial/</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="resumen-ejecutivo" class="level2">
+<h2 class="anchored" data-anchor-id="resumen-ejecutivo">Resumen Ejecutivo</h2>
+<p>Los <strong>protocolos de administración de red</strong> son esenciales para monitoreo automatizado y escalable:</p>
+<p><strong>SNMP:</strong> - ✅ Monitoreo de estado de dispositivos (CPU, RAM, interfaces) - ✅ Universal (todos los vendors) - ⚠️ Usar SNMPv3 (v1/v2c inseguros) - 📊 Integración con Prometheus/Grafana</p>
+<p><strong>NetFlow/IPFIX:</strong> - ✅ Análisis de flujos de red (quién habla con quién) - ✅ Detección de anomalías (DDoS, escaneos, exfiltración) - ✅ Top talkers, protocolos, conversaciones - 📊 Herramientas: nfdump, ntopng, ElastiFlow</p>
+<p><strong>sFlow:</strong> - ✅ Muestreo estadístico (bajo overhead) - ✅ Switches de alto throughput (10G+) - ✅ Similar a NetFlow pero más eficiente</p>
+<p><strong>Stack recomendado:</strong> - SNMP Exporter → Prometheus → Grafana (métricas) - softflowd → nfcapd → ntopng (flujos) - Blackbox Exporter → Prometheus (uptime)</p>
+<p><strong>Conclusión:</strong> Sin protocolos de administración, el monitoreo de red moderna es <strong>imposible a escala</strong>. SNMP + NetFlow proporcionan visibilidad completa de infraestructura y tráfico.</p>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

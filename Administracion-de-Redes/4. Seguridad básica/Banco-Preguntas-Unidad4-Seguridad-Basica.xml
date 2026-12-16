@@ -1,0 +1,1925 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 4/Seguridad Básica</text>
+    </category>
+    <info format="html">Banco de preguntas de Seguridad básica</info>
+    <idnumber />
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 4/4.1 Elementos de la seguridad</text>
+    </category>
+    <info format="html">Categoría de reactivos: 4.1 Elementos de la seguridad</info>
+    <idnumber />
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-41-MC001</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué propiedad CIA garantiza que la información sea accesible a personas autorizadas?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Confidencialidad</text>
+      <feedback format="html">
+        <text>Protege quién puede conocer la información.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Integridad</text>
+      <feedback format="html">
+        <text>Protege que la información permanezca correcta.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Disponibilidad</text>
+      <feedback format="html">
+        <text>Correcto: la disponibilidad mantiene el acceso necesario.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Autenticación</text>
+      <feedback format="html">
+        <text>Solo verifica identidad.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U4-41-VF001</text>
+    </name>
+    <questiontext format="html">
+      <text>El cifrado protege por sí solo la información contra su eliminación accidental.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>El cifrado protege confidencialidad, mientras que los respaldos y la recuperación ayudan contra pérdidas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Incorrecto. El cifrado protege confidencialidad, mientras que los respaldos y la recuperación ayudan contra pérdidas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>El cifrado protege confidencialidad, mientras que los respaldos y la recuperación ayudan contra pérdidas.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U4-41-REL001</text>
+    </name>
+    <questiontext format="html">
+      <text>Relacione cada elemento con su definición.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Activo</text>
+      <answer>
+        <text>Recurso con valor que requiere protección</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Amenaza</text>
+      <answer>
+        <text>Agente o circunstancia capaz de causar daño</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Vulnerabilidad</text>
+      <answer>
+        <text>Debilidad aprovechable</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Incidente</text>
+      <answer>
+        <text>Evento que afecta o puede afectar CIA</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-41-MS001</text>
+    </name>
+    <questiontext format="html">
+      <text>Seleccione controles que pueden contribuir a disponibilidad.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Redundancia</text>
+      <feedback format="html">
+        <text>Puede mantener servicios durante una falla.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Energía protegida</text>
+      <feedback format="html">
+        <text>Reduce interrupciones por pérdida eléctrica.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Respaldos probados</text>
+      <feedback format="html">
+        <text>Permiten recuperar datos y servicios.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Cifrado de discos solamente</text>
+      <feedback format="html">
+        <text>No garantiza disponibilidad por sí solo.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-41-MC002</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué proceso verifica la identidad de una persona, dispositivo o servicio?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Autorización</text>
+      <feedback format="html">
+        <text>La autorización determina acciones permitidas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Autenticación</text>
+      <feedback format="html">
+        <text>Correcto: la autenticación prueba identidad.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Auditoría</text>
+      <feedback format="html">
+        <text>La auditoría registra acciones.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Respaldado</text>
+      <feedback format="html">
+        <text>No es un proceso de identidad.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U4-41-VF002</text>
+    </name>
+    <questiontext format="html">
+      <text>Una cuenta individual mejora la trazabilidad respecto de una cuenta compartida.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Las cuentas individuales permiten relacionar acciones con una identidad.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Las cuentas individuales permiten relacionar acciones con una identidad.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Incorrecto. Las cuentas individuales permiten relacionar acciones con una identidad.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-41-MC003</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué principio permite a una identidad solo los permisos necesarios?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Separación de funciones</text>
+      <feedback format="html">
+        <text>Distribuye responsabilidades para evitar concentración.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Mínimo privilegio</text>
+      <feedback format="html">
+        <text>Correcto: concede solo permisos necesarios.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Defensa externa</text>
+      <feedback format="html">
+        <text>No es un principio formal de privilegios.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Disponibilidad máxima</text>
+      <feedback format="html">
+        <text>No se refiere a permisos mínimos.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U4-41-REL002</text>
+    </name>
+    <questiontext format="html">
+      <text>Relacione la función con su propósito.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Autenticación</text>
+      <answer>
+        <text>Comprobar identidad</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Autorización</text>
+      <answer>
+        <text>Determinar acciones permitidas</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Auditoría</text>
+      <answer>
+        <text>Registrar acciones relevantes</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Cifrado</text>
+      <answer>
+        <text>Proteger confidencialidad de datos</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-41-MC004</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué propiedad CIA está relacionada principalmente con firmas y hashes?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Confidencialidad</text>
+      <feedback format="html">
+        <text>El cifrado protege principalmente confidencialidad.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Integridad</text>
+      <feedback format="html">
+        <text>Correcto: firmas y hashes ayudan a detectar modificaciones.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Disponibilidad</text>
+      <feedback format="html">
+        <text>Los respaldos son más directos para disponibilidad.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Autenticación</text>
+      <feedback format="html">
+        <text>Es identidad, no integridad.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-41-MS002</text>
+    </name>
+    <questiontext format="html">
+      <text>Seleccione ejemplos de activos de red.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Servidor</text>
+      <feedback format="html">
+        <text>Tiene valor y requiere protección.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Configuración</text>
+      <feedback format="html">
+        <text>Puede afectar la operación y seguridad.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Credencial</text>
+      <feedback format="html">
+        <text>Permite acceso y debe protegerse.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Edificio vacío sin relación con el servicio</text>
+      <feedback format="html">
+        <text>No se considera activo salvo que tenga relación con el alcance.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 4/4.2 Riesgos y amenazas</text>
+    </category>
+    <info format="html">Categoría de reactivos: 4.2 Riesgos y amenazas</info>
+    <idnumber />
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-42-MC001</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué expresión describe la formulación introductoria del riesgo?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Probabilidad × impacto</text>
+      <feedback format="html">
+        <text>Correcto: ayuda a comparar prioridades.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Amenaza × activo</text>
+      <feedback format="html">
+        <text>No es la fórmula básica usada.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Integridad + cifrado</text>
+      <feedback format="html">
+        <text>No describe riesgo.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Costo ÷ disponibilidad</text>
+      <feedback format="html">
+        <text>No es la fórmula básica.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U4-42-VF001</text>
+    </name>
+    <questiontext format="html">
+      <text>Una vulnerabilidad es una debilidad que una amenaza puede aprovechar.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>La vulnerabilidad expone una debilidad que puede ser aprovechada.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>La vulnerabilidad expone una debilidad que puede ser aprovechada.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Incorrecto. La vulnerabilidad expone una debilidad que puede ser aprovechada.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U4-42-REL001</text>
+    </name>
+    <questiontext format="html">
+      <text>Relacione el tipo de amenaza con un ejemplo.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Accidental</text>
+      <answer>
+        <text>Error de configuración</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Ambiental</text>
+      <answer>
+        <text>Pérdida de energía</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Interna</text>
+      <answer>
+        <text>Abuso de privilegios</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Externa</text>
+      <answer>
+        <text>Ingeniería social</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-42-MS001</text>
+    </name>
+    <questiontext format="html">
+      <text>Seleccione acciones propias de un análisis básico de riesgos.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Delimitar el sistema y los activos</text>
+      <feedback format="html">
+        <text>Define el alcance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Estimar probabilidad e impacto</text>
+      <feedback format="html">
+        <text>Permite priorizar.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Asignar responsable y fecha</text>
+      <feedback format="html">
+        <text>Convierte el análisis en acción.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Aceptar todo riesgo sin revisión</text>
+      <feedback format="html">
+        <text>No constituye tratamiento responsable.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-42-MC002</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué tipo de control evita o reduce la probabilidad de un evento?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Detectivo</text>
+      <feedback format="html">
+        <text>Detecta eventos ocurridos.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Correctivo</text>
+      <feedback format="html">
+        <text>Recupera o reduce daño.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Preventivo</text>
+      <feedback format="html">
+        <text>Correcto: parcheo y segmentación previenen.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Contingente</text>
+      <feedback format="html">
+        <text>No es la clasificación principal.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U4-42-VF002</text>
+    </name>
+    <questiontext format="html">
+      <text>El riesgo residual es el riesgo que permanece después de aplicar controles.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Es el riesgo restante después del tratamiento.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Es el riesgo restante después del tratamiento.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Incorrecto. Es el riesgo restante después del tratamiento.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-42-MC003</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué opción elimina la actividad o exposición que genera el riesgo?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Transferir</text>
+      <feedback format="html">
+        <text>Comparte consecuencias mediante contratos o seguro.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Mitigar</text>
+      <feedback format="html">
+        <text>Reduce probabilidad o impacto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Evitar</text>
+      <feedback format="html">
+        <text>Correcto: elimina la actividad o exposición.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Aceptar</text>
+      <feedback format="html">
+        <text>Reconoce el riesgo sin eliminarlo.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U4-42-REL002</text>
+    </name>
+    <questiontext format="html">
+      <text>Relacione el tratamiento con su definición.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Mitigar</text>
+      <answer>
+        <text>Aplicar controles para reducir probabilidad o impacto</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Evitar</text>
+      <answer>
+        <text>Eliminar la actividad o exposición</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Transferir</text>
+      <answer>
+        <text>Compartir consecuencias contractualmente</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Aceptar</text>
+      <answer>
+        <text>Reconocer explícitamente el riesgo aprobado</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-42-MC004</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué herramienta puede realizar reconocimiento limitado dentro de un laboratorio autorizado?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Nmap</text>
+      <feedback format="html">
+        <text>Puede identificar equipos y servicios en el alcance definido.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Logrotate</text>
+      <feedback format="html">
+        <text>Solo administra rotación de logs.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>SHA-256</text>
+      <feedback format="html">
+        <text>Solo calcula huellas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>VPN</text>
+      <feedback format="html">
+        <text>Establece un canal seguro.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-42-MS002</text>
+    </name>
+    <questiontext format="html">
+      <text>Seleccione controles en una estrategia equilibrada.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Preventivos</text>
+      <feedback format="html">
+        <text>Reducen probabilidad.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Detectivos</text>
+      <feedback format="html">
+        <text>Identifican eventos.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Correctivos</text>
+      <feedback format="html">
+        <text>Recuperan o reducen daño.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Únicamente preventivos</text>
+      <feedback format="html">
+        <text>Una sola categoría no cubre todo el ciclo.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 4/4.3 Políticas de seguridad</text>
+    </category>
+    <info format="html">Categoría de reactivos: 4.3 Políticas de seguridad</info>
+    <idnumber />
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-43-MC001</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Cuál documento establece objetivos, responsabilidades y reglas obligatorias aprobadas?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Política de seguridad</text>
+      <feedback format="html">
+        <text>Correcto: define obligaciones generales de la organización.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Guía</text>
+      <feedback format="html">
+        <text>Es orientativa y no obliga con el mismo nivel.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Log de sistema</text>
+      <feedback format="html">
+        <text>Registra eventos.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Diagrama físico</text>
+      <feedback format="html">
+        <text>Representa infraestructura.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U4-43-VF001</text>
+    </name>
+    <questiontext format="html">
+      <text>Un estándar puede especificar una longitud mínima de contraseña derivada de una política.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>La política es general y el estándar concretiza requisitos específicos.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>La política es general y el estándar concretiza requisitos específicos.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Incorrecto. La política es general y el estándar concretiza requisitos específicos.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U4-43-REL001</text>
+    </name>
+    <questiontext format="html">
+      <text>Relacione el documento o elemento con su función.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Política</text>
+      <answer>
+        <text>Establece reglas generales aprobadas</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Estándar</text>
+      <answer>
+        <text>Uniforma requisitos específicos</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Procedimiento</text>
+      <answer>
+        <text>Describe pasos de ejecución</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Guía</text>
+      <answer>
+        <text>Orienta sin ser tan obligatoria</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-43-MS001</text>
+    </name>
+    <questiontext format="html">
+      <text>Seleccione componentes útiles de una política operable.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Alcance</text>
+      <feedback format="html">
+        <text>Delimita personas y recursos incluidos.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Responsabilidades</text>
+      <feedback format="html">
+        <text>Define quién hace qué.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Excepciones y cumplimiento</text>
+      <feedback format="html">
+        <text>Controla desviaciones autorizadas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Colores decorativos</text>
+      <feedback format="html">
+        <text>No son componentes necesarios.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-43-MC002</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué práctica corresponde a una gestión segura de identidades?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Cuentas compartidas</text>
+      <feedback format="html">
+        <text>Debilitan trazabilidad.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Revisión periódica de privilegios</text>
+      <feedback format="html">
+        <text>Correcto: mantiene permisos adecuados.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Credenciales impresas</text>
+      <feedback format="html">
+        <text>Incrementan exposición.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Acceso administrativo permanente</text>
+      <feedback format="html">
+        <text>Vulnera mínimo privilegio.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U4-43-VF002</text>
+    </name>
+    <questiontext format="html">
+      <text>Una excepción de seguridad debe contar con autorización, vigencia y controles compensatorios.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Las excepciones deben ser documentadas y controladas.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Las excepciones deben ser documentadas y controladas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Incorrecto. Las excepciones deben ser documentadas y controladas.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-43-MC003</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué canal es apropiado para acceso remoto según una política segura?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Contraseña compartida</text>
+      <feedback format="html">
+        <text>No permite trazabilidad.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>VPN o canal cifrado autorizado</text>
+      <feedback format="html">
+        <text>Correcto: protege el acceso remoto con autorización.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Correo sin cifrado</text>
+      <feedback format="html">
+        <text>Expone credenciales o datos.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Puerto administrativo público</text>
+      <feedback format="html">
+        <text>Aumenta exposición.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U4-43-REL002</text>
+    </name>
+    <questiontext format="html">
+      <text>Relacione el elemento con su evidencia.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Cuentas administrativas</text>
+      <answer>
+        <text>Revisión de miembros y registros</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Servicios necesarios</text>
+      <answer>
+        <text>Inventario de puertos y reglas</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Respaldos</text>
+      <answer>
+        <text>Prueba de restauración</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Incidentes</text>
+      <answer>
+        <text>Registro de fecha, alcance y acciones</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-43-MC004</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué elemento hace verificable una regla de política?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Responsable, frecuencia y evidencia</text>
+      <feedback format="html">
+        <text>Correcto: permite demostrar cumplimiento.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Longitud de una leyenda</text>
+      <feedback format="html">
+        <text>No garantiza comprobación.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Una frase sin responsable</text>
+      <feedback format="html">
+        <text>No es verificable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Uso de marcas corporativas</text>
+      <feedback format="html">
+        <text>No establece cumplimiento técnico.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-43-MS002</text>
+    </name>
+    <questiontext format="html">
+      <text>Seleccione responsabilidades típicas de una política institucional.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Usuarios protegen credenciales</text>
+      <feedback format="html">
+        <text>Es una obligación individual.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Sistemas administra cuentas y respaldos</text>
+      <feedback format="html">
+        <text>Es una responsabilidad técnica.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Dirección aprueba y asigna recursos</text>
+      <feedback format="html">
+        <text>La dirección debe respaldar la política.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Nadie debe revisar excepciones</text>
+      <feedback format="html">
+        <text>Impediría controlar desviaciones.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 4/4.4 Mecanismos de seguridad físicos y lógicos</text>
+    </category>
+    <info format="html">Categoría de reactivos: 4.4 Mecanismos de seguridad físicos y lógicos</info>
+    <idnumber />
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-44-MC001</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué herramienta calcula una huella SHA-256 de un archivo?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>sha256sum</text>
+      <feedback format="html">
+        <text>Correcto: genera o verifica un digest SHA-256.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>UFW</text>
+      <feedback format="html">
+        <text>Administra reglas de firewall.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wireshark</text>
+      <feedback format="html">
+        <text>Captura tráfico.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Nmap</text>
+      <feedback format="html">
+        <text>Descubre equipos y puertos.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U4-44-VF001</text>
+    </name>
+    <questiontext format="html">
+      <text>Una función hash puede detectar cambios en un archivo, pero no demuestra por sí sola quién realizó el cambio.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Para autenticidad se requieren firmas, permisos y registros.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Para autenticidad se requieren firmas, permisos y registros.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Incorrecto. Para autenticidad se requieren firmas, permisos y registros.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U4-44-REL001</text>
+    </name>
+    <questiontext format="html">
+      <text>Relacione el mecanismo con su aplicación.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>UFW</text>
+      <answer>
+        <text>Firewall de Linux</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>ACL de red</text>
+      <answer>
+        <text>Filtrado por origen, destino y puerto</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>SHA-256</text>
+      <answer>
+        <text>Huella de integridad</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>SSH</text>
+      <answer>
+        <text>Administración remota cifrada</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-44-MS001</text>
+    </name>
+    <questiontext format="html">
+      <text>Seleccione controles físicos o lógicos de defensa en profundidad.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Cerradura y control de visitantes</text>
+      <feedback format="html">
+        <text>Protege físicamente.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Firewall y segmentación</text>
+      <feedback format="html">
+        <text>Protegen por capas lógicas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Respaldo y monitoreo</text>
+      <feedback format="html">
+        <text>Apoyan recuperación y detección.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Mostrar contraseñas en pantalla</text>
+      <feedback format="html">
+        <text>No es un control seguro.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-44-MC002</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué estrategia de firewall reduce exposición entrante?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Permitir todo por defecto</text>
+      <feedback format="html">
+        <text>Aumenta exposición.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Denegar entradas por defecto y permitir servicios necesarios</text>
+      <feedback format="html">
+        <text>Correcto: aplica mínimo acceso.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Eliminar todos los registros</text>
+      <feedback format="html">
+        <text>Impide auditoría.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Abrir todos los puertos</text>
+      <feedback format="html">
+        <text>No limita superficie de ataque.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U4-44-VF002</text>
+    </name>
+    <questiontext format="html">
+      <text>El cifrado garantiza control de acceso y permisos correctos sin configurar autorizaciones.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Cifrado protege datos, pero no sustituye autenticación ni autorización.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Incorrecto. Cifrado protege datos, pero no sustituye autenticación ni autorización.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Cifrado protege datos, pero no sustituye autenticación ni autorización.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-44-MC003</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué acción es necesaria antes de modificar una regla crítica de firewall?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Respaldar la configuración y preparar reversión</text>
+      <feedback format="html">
+        <text>Correcto: reduce riesgo de bloqueo.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Publicar la configuración</text>
+      <feedback format="html">
+        <text>Puede revelar detalles sensibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Cerrar la consola inmediatamente</text>
+      <feedback format="html">
+        <text>Elimina el acceso de recuperación.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Permitir primero todo el tráfico</text>
+      <feedback format="html">
+        <text>Aumenta exposición innecesariamente.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U4-44-REL002</text>
+    </name>
+    <questiontext format="html">
+      <text>Relacione la herramienta con su aplicación en seguridad.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Wireshark</text>
+      <answer>
+        <text>Analizar tráfico capturado</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>journalctl</text>
+      <answer>
+        <text>Consultar registros systemd</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>ss</text>
+      <answer>
+        <text>Observar sockets y puertos activos</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Respaldo restaurado</text>
+      <answer>
+        <text>Validar recuperación</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-44-MC004</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué prueba demuestra mejor que un respaldo es recuperable?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Existencia del archivo únicamente</text>
+      <feedback format="html">
+        <text>No demuestra restauración.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Restauración controlada</text>
+      <feedback format="html">
+        <text>Correcto: valida el proceso de recuperación.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Nombre largo</text>
+      <feedback format="html">
+        <text>No prueba recuperación.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Compra de más disco</text>
+      <feedback format="html">
+        <text>No verifica integridad ni restauración.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-44-MS002</text>
+    </name>
+    <questiontext format="html">
+      <text>Seleccione prácticas antes de ejecutar una prueba de un control.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Definir el comportamiento esperado</text>
+      <feedback format="html">
+        <text>Establece criterio.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Ejecutar en entorno autorizado</text>
+      <feedback format="html">
+        <text>Limita impacto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Registrar hora y resultado</text>
+      <feedback format="html">
+        <text>Produce evidencia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Modificar variables sin documentación</text>
+      <feedback format="html">
+        <text>Reduce trazabilidad.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Administracion de Redes/Unidad 4/4.5 Resolución de problemas de seguridad</text>
+    </category>
+    <info format="html">Categoría de reactivos: 4.5 Resolución de problemas de seguridad</info>
+    <idnumber />
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-45-MC001</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Cuál es el primer paso de una respuesta profesional ante un síntoma de seguridad?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Cambiar muchas variables a la vez</text>
+      <feedback format="html">
+        <text>Dificulta identificar la causa.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Registrar el incidente y determinar el alcance</text>
+      <feedback format="html">
+        <text>Correcto: inicia identificación y trazabilidad.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Publicar datos sensibles</text>
+      <feedback format="html">
+        <text>Inapropiado.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Declarar la causa sin evidencia</text>
+      <feedback format="html">
+        <text>No cumple rigor técnico.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U4-45-VF001</text>
+    </name>
+    <questiontext format="html">
+      <text>Contener un incidente puede incluir aislar temporalmente un nodo o revocar credenciales.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>La contención limita propagación o impacto.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>La contención limita propagación o impacto.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Incorrecto. La contención limita propagación o impacto.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U4-45-REL001</text>
+    </name>
+    <questiontext format="html">
+      <text>Relacione la fuente de evidencia con su uso.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>journalctl</text>
+      <answer>
+        <text>Consultar registros del sistema</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>ss</text>
+      <answer>
+        <text>Revisar puertos y sockets</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>ip</text>
+      <answer>
+        <text>Examinar interfaces y rutas</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>sha256sum</text>
+      <answer>
+        <text>Verificar integridad de archivos</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-45-MS001</text>
+    </name>
+    <questiontext format="html">
+      <text>Seleccione fases válidas de resolución de incidentes.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Identificación y registro</text>
+      <feedback format="html">
+        <text>Reconoce el problema y el alcance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Contención</text>
+      <feedback format="html">
+        <text>Limita propagación o daño.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Recuperación y validación</text>
+      <feedback format="html">
+        <text>Restaura y verifica un estado seguro.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Modificar todo el sistema sin registro</text>
+      <feedback format="html">
+        <text>No aporta trazabilidad.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-45-MC002</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué criterio ayuda a priorizar un incidente?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Impacto y urgencia</text>
+      <feedback format="html">
+        <text>Correcto: consideran daño y rapidez de crecimiento.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Color del equipo</text>
+      <feedback format="html">
+        <text>No es criterio técnico.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Cantidad de mensajes enviados por una persona</text>
+      <feedback format="html">
+        <text>No sustituye impacto y urgencia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Orden alfabético</text>
+      <feedback format="html">
+        <text>No permite priorización segura.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name>
+      <text>U4-45-VF002</text>
+    </name>
+    <questiontext format="html">
+      <text>Resolver el síntoma garantiza que se eliminó la causa raíz.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Puede ser necesaria una investigación posterior para prevenir recurrencia.</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="plain_text">
+      <text>true</text>
+      <feedback format="html">
+        <text>Incorrecto. Puede ser necesaria una investigación posterior para prevenir recurrencia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="plain_text">
+      <text>false</text>
+      <feedback format="html">
+        <text>Puede ser necesaria una investigación posterior para prevenir recurrencia.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-45-MC003</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué herramienta permite consultar registros administrados por systemd?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>journalctl</text>
+      <feedback format="html">
+        <text>Correcto: consulta el journal de systemd.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Nmap</text>
+      <feedback format="html">
+        <text>Descubre puertos.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>ACL</text>
+      <feedback format="html">
+        <text>Filtra tráfico.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>SHA-256</text>
+      <feedback format="html">
+        <text>Calcula huellas.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="matching">
+    <name>
+      <text>U4-45-REL002</text>
+    </name>
+    <questiontext format="html">
+      <text>Relacione la etapa con su propósito.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text>Hipótesis</text>
+      <answer>
+        <text>Explicación comprobable</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Contención</text>
+      <answer>
+        <text>Limitar propagación o impacto</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Recuperación</text>
+      <answer>
+        <text>Restaurar estado seguro</text>
+      </answer>
+    </subquestion>
+    <subquestion format="html">
+      <text>Causa raíz</text>
+      <answer>
+        <text>Determinar por qué ocurrió el incidente</text>
+      </answer>
+    </subquestion>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-45-MC004</text>
+    </name>
+    <questiontext format="html">
+      <text>¿Qué contenido debe incluir el cierre técnico de un incidente?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Línea de tiempo, evidencia, impacto y controles preventivos</text>
+      <feedback format="html">
+        <text>Correcto: documenta el evento y el aprendizaje.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Solo el nombre de la herramienta</text>
+      <feedback format="html">
+        <text>Insuficiente.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Datos personales innecesarios</text>
+      <feedback format="html">
+        <text>Debe evitarse.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Una causa declarada sin evidencia</text>
+      <feedback format="html">
+        <text>No es cerramiento profesional.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>U4-45-MS002</text>
+    </name>
+    <questiontext format="html">
+      <text>Seleccione controles preventivos posteriores a un incidente.</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text />
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text>Parcheo</text>
+      <feedback format="html">
+        <text>Corrige vulnerabilidades.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Revisión por pares</text>
+      <feedback format="html">
+        <text>Reduce errores de configuración.</text>
+      </feedback>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text>Automatización y alertas</text>
+      <feedback format="html">
+        <text>Mejora detección y consistencia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text>Eliminar todos los registros</text>
+      <feedback format="html">
+        <text>Impide análisis y trazabilidad.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

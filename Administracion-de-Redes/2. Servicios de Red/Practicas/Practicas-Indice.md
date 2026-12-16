@@ -28,6 +28,7 @@ La plataforma no sustituye la competencia: se evaluará la capacidad de explicar
 | 6 | NFS | [Práctica 6 - NFS](Practica%206%20-%20NFS.md) | 1.5 h | Directorio compartido y permisos |
 | 7 | LDAP | [Práctica 7 - LDAP](Practica%207%20-%20LDAP.md) | 2 h | Directorio de usuarios y grupos |
 | 8 | SMTP/IMAP/POP | [Práctica 8 - Correo SMTP IMAP POP](Practica%208%20-%20Correo%20SMTP%20IMAP%20POP.md) | 1.5 h | Flujo de correo local |
+| 8.a | SMTP/IMAP/POP | [Práctica 8.a - Análisis de encabezados y cliente de correo](Practica%202.8.a%20-%20Analisis%20de%20encabezados%20y%20cliente%20de%20correo.md) | 2 h | Encabezados, MIME, configuración y diagnóstico de correo |
 | 9 | Proxy | [Práctica 9 - Proxy](Practica%209%20-%20Proxy.md) | 1.5 h | Solicitud permitida y rechazada |
 
 ## Organización de equipos

@@ -1,5 +1,9 @@
 # Proyecto Integrador: Administración y operación de la red empresarial de "La Vaca Lola"
 
+## Introducción común a los proyectos integradores
+
+El objetivo común de los proyectos **La Vaca Lola** e **ISP** es diseñar, implementar y documentar una infraestructura de red operativa, segura y medible, aplicando de manera integrada las cinco funciones de administración **FCAPS**: fallas, configuración, contabilidad, desempeño y seguridad. En La Vaca Lola, la red da soporte a los procesos de una empresa con corporativo, regiones, plantas y tiendas; en el proyecto ISP, la infraestructura proporciona conectividad y servicios a clientes y comunidades. En ambos escenarios, el equipo deberá integrar, según aplique, los contenidos de las demás unidades mediante servicios como servidores web, servidores de archivos y DNS, así como gestión de tickets e incidentes, observabilidad y controles de seguridad. La operación se organizará desde un **Centro de Operaciones de Red (NOC)**, respaldado por evidencias y herramientas seleccionadas con apoyo del documento [Software para gestión de redes](../Software%20para%20Gestion%20de%20Redes.md); la evaluación utilizará la [rúbrica común de los proyectos integradores](./Rubrica_Comun_Proyectos_Integradores.md).
+
 ## 1. Descripción general
 
 El proyecto integrador consiste en diseñar, implementar y documentar la infraestructura técnica y operativa de la red de una empresa productora, distribuidora y comercializadora de carne denominada **La Vaca Lola**.
@@ -484,20 +488,11 @@ El proyecto debe entregarse como paquete documental y práctico.
    - Resultados.
    - Retos y soluciones.
 
-## 13. Criterios sugeridos de evaluación
+## 13. Evaluación
 
-- Diseño y coherencia de la infraestructura.
-- Correcta implementación de servicios.
-- Aplicación integrada de FCAPS.
-- Calidad del monitoreo.
-- Diagnóstico y recuperación ante fallas.
-- Gestión de configuración.
-- Análisis de consumo.
-- Gestión del desempeño.
-- Seguridad y control de acceso.
-- Organización del equipo.
-- Documentación técnica.
-- Evidencias y presentación.
+La evaluación de este proyecto se realizará con la [rúbrica común de los
+proyectos integradores](./Rubrica_Comun_Proyectos_Integradores.md), con una
+ponderación total de 100 puntos.
 
 ## 14. Estructura de entrega
 

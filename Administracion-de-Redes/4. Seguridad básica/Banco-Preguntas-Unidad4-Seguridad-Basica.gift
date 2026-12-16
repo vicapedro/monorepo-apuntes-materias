@@ -1,0 +1,391 @@
+$CATEGORY: $course$/Administracion de Redes/Unidad 4/Seguridad Básica
+
+$CATEGORY: $course$/Administracion de Redes/Unidad 4/4.1 Elementos de la seguridad
+
+::U4-41-MC001::
+¿Qué propiedad CIA garantiza que la información sea accesible a personas autorizadas?
+{
+    ~Confidencialidad # Protege quién puede conocer la información.
+    ~Integridad # Protege que la información permanezca correcta.
+    =Disponibilidad # Correcto\: la disponibilidad mantiene el acceso necesario.
+    ~Autenticación # Solo verifica identidad.
+}
+
+::U4-41-VF001::El cifrado protege por sí solo la información contra su eliminación accidental. {FALSE#El cifrado protege confidencialidad, mientras que los respaldos y la recuperación ayudan contra pérdidas.}
+
+::U4-41-REL001::
+Relacione cada elemento con su definición.
+{
+    =Activo -> Recurso con valor que requiere protección
+    =Amenaza -> Agente o circunstancia capaz de causar daño
+    =Vulnerabilidad -> Debilidad aprovechable
+    =Incidente -> Evento que afecta o puede afectar CIA
+}
+
+::U4-41-MS001::
+Seleccione controles que pueden contribuir a disponibilidad.
+{
+    ~%33.3333%Redundancia # Puede mantener servicios durante una falla.
+    ~%33.3333%Energía protegida # Reduce interrupciones por pérdida eléctrica.
+    ~%33.3333%Respaldos probados # Permiten recuperar datos y servicios.
+    ~%-100%Cifrado de discos solamente # No garantiza disponibilidad por sí solo.
+}
+
+::U4-41-MC002::
+¿Qué proceso verifica la identidad de una persona, dispositivo o servicio?
+{
+    ~Autorización # La autorización determina acciones permitidas.
+    =Autenticación # Correcto\: la autenticación prueba identidad.
+    ~Auditoría # La auditoría registra acciones.
+    ~Respaldado # No es un proceso de identidad.
+}
+
+::U4-41-VF002::Una cuenta individual mejora la trazabilidad respecto de una cuenta compartida. {TRUE#Las cuentas individuales permiten relacionar acciones con una identidad.}
+
+::U4-41-MC003::
+¿Qué principio permite a una identidad solo los permisos necesarios?
+{
+    ~Separación de funciones # Distribuye responsabilidades para evitar concentración.
+    =Mínimo privilegio # Correcto\: concede solo permisos necesarios.
+    ~Defensa externa # No es un principio formal de privilegios.
+    ~Disponibilidad máxima # No se refiere a permisos mínimos.
+}
+
+::U4-41-REL002::
+Relacione la función con su propósito.
+{
+    =Autenticación -> Comprobar identidad
+    =Autorización -> Determinar acciones permitidas
+    =Auditoría -> Registrar acciones relevantes
+    =Cifrado -> Proteger confidencialidad de datos
+}
+
+::U4-41-MC004::
+¿Qué propiedad CIA está relacionada principalmente con firmas y hashes?
+{
+    ~Confidencialidad # El cifrado protege principalmente confidencialidad.
+    =Integridad # Correcto\: firmas y hashes ayudan a detectar modificaciones.
+    ~Disponibilidad # Los respaldos son más directos para disponibilidad.
+    ~Autenticación # Es identidad, no integridad.
+}
+
+::U4-41-MS002::
+Seleccione ejemplos de activos de red.
+{
+    ~%33.3333%Servidor # Tiene valor y requiere protección.
+    ~%33.3333%Configuración # Puede afectar la operación y seguridad.
+    ~%33.3333%Credencial # Permite acceso y debe protegerse.
+    ~%-100%Edificio vacío sin relación con el servicio # No se considera activo salvo que tenga relación con el alcance.
+}
+
+$CATEGORY: $course$/Administracion de Redes/Unidad 4/4.2 Riesgos y amenazas
+
+::U4-42-MC001::
+¿Qué expresión describe la formulación introductoria del riesgo?
+{
+    =Probabilidad × impacto # Correcto\: ayuda a comparar prioridades.
+    ~Amenaza × activo # No es la fórmula básica usada.
+    ~Integridad + cifrado # No describe riesgo.
+    ~Costo ÷ disponibilidad # No es la fórmula básica.
+}
+
+::U4-42-VF001::Una vulnerabilidad es una debilidad que una amenaza puede aprovechar. {TRUE#La vulnerabilidad expone una debilidad que puede ser aprovechada.}
+
+::U4-42-REL001::
+Relacione el tipo de amenaza con un ejemplo.
+{
+    =Accidental -> Error de configuración
+    =Ambiental -> Pérdida de energía
+    =Interna -> Abuso de privilegios
+    =Externa -> Ingeniería social
+}
+
+::U4-42-MS001::
+Seleccione acciones propias de un análisis básico de riesgos.
+{
+    ~%33.3333%Delimitar el sistema y los activos # Define el alcance.
+    ~%33.3333%Estimar probabilidad e impacto # Permite priorizar.
+    ~%33.3333%Asignar responsable y fecha # Convierte el análisis en acción.
+    ~%-100%Aceptar todo riesgo sin revisión # No constituye tratamiento responsable.
+}
+
+::U4-42-MC002::
+¿Qué tipo de control evita o reduce la probabilidad de un evento?
+{
+    ~Detectivo # Detecta eventos ocurridos.
+    ~Correctivo # Recupera o reduce daño.
+    =Preventivo # Correcto\: parcheo y segmentación previenen.
+    ~Contingente # No es la clasificación principal.
+}
+
+::U4-42-VF002::El riesgo residual es el riesgo que permanece después de aplicar controles. {TRUE#Es el riesgo restante después del tratamiento.}
+
+::U4-42-MC003::
+¿Qué opción elimina la actividad o exposición que genera el riesgo?
+{
+    ~Transferir # Comparte consecuencias mediante contratos o seguro.
+    ~Mitigar # Reduce probabilidad o impacto.
+    =Evitar # Correcto\: elimina la actividad o exposición.
+    ~Aceptar # Reconoce el riesgo sin eliminarlo.
+}
+
+::U4-42-REL002::
+Relacione el tratamiento con su definición.
+{
+    =Mitigar -> Aplicar controles para reducir probabilidad o impacto
+    =Evitar -> Eliminar la actividad o exposición
+    =Transferir -> Compartir consecuencias contractualmente
+    =Aceptar -> Reconocer explícitamente el riesgo aprobado
+}
+
+::U4-42-MC004::
+¿Qué herramienta puede realizar reconocimiento limitado dentro de un laboratorio autorizado?
+{
+    =Nmap # Puede identificar equipos y servicios en el alcance definido.
+    ~Logrotate # Solo administra rotación de logs.
+    ~SHA-256 # Solo calcula huellas.
+    ~VPN # Establece un canal seguro.
+}
+
+::U4-42-MS002::
+Seleccione controles en una estrategia equilibrada.
+{
+    ~%33.3333%Preventivos # Reducen probabilidad.
+    ~%33.3333%Detectivos # Identifican eventos.
+    ~%33.3333%Correctivos # Recuperan o reducen daño.
+    ~%-100%Únicamente preventivos # Una sola categoría no cubre todo el ciclo.
+}
+
+$CATEGORY: $course$/Administracion de Redes/Unidad 4/4.3 Políticas de seguridad
+
+::U4-43-MC001::
+¿Cuál documento establece objetivos, responsabilidades y reglas obligatorias aprobadas?
+{
+    =Política de seguridad # Correcto\: define obligaciones generales de la organización.
+    ~Guía # Es orientativa y no obliga con el mismo nivel.
+    ~Log de sistema # Registra eventos.
+    ~Diagrama físico # Representa infraestructura.
+}
+
+::U4-43-VF001::Un estándar puede especificar una longitud mínima de contraseña derivada de una política. {TRUE#La política es general y el estándar concretiza requisitos específicos.}
+
+::U4-43-REL001::
+Relacione el documento o elemento con su función.
+{
+    =Política -> Establece reglas generales aprobadas
+    =Estándar -> Uniforma requisitos específicos
+    =Procedimiento -> Describe pasos de ejecución
+    =Guía -> Orienta sin ser tan obligatoria
+}
+
+::U4-43-MS001::
+Seleccione componentes útiles de una política operable.
+{
+    ~%33.3333%Alcance # Delimita personas y recursos incluidos.
+    ~%33.3333%Responsabilidades # Define quién hace qué.
+    ~%33.3333%Excepciones y cumplimiento # Controla desviaciones autorizadas.
+    ~%-100%Colores decorativos # No son componentes necesarios.
+}
+
+::U4-43-MC002::
+¿Qué práctica corresponde a una gestión segura de identidades?
+{
+    ~Cuentas compartidas # Debilitan trazabilidad.
+    =Revisión periódica de privilegios # Correcto\: mantiene permisos adecuados.
+    ~Credenciales impresas # Incrementan exposición.
+    ~Acceso administrativo permanente # Vulnera mínimo privilegio.
+}
+
+::U4-43-VF002::Una excepción de seguridad debe contar con autorización, vigencia y controles compensatorios. {TRUE#Las excepciones deben ser documentadas y controladas.}
+
+::U4-43-MC003::
+¿Qué canal es apropiado para acceso remoto según una política segura?
+{
+    ~Contraseña compartida # No permite trazabilidad.
+    =VPN o canal cifrado autorizado # Correcto\: protege el acceso remoto con autorización.
+    ~Correo sin cifrado # Expone credenciales o datos.
+    ~Puerto administrativo público # Aumenta exposición.
+}
+
+::U4-43-REL002::
+Relacione el elemento con su evidencia.
+{
+    =Cuentas administrativas -> Revisión de miembros y registros
+    =Servicios necesarios -> Inventario de puertos y reglas
+    =Respaldos -> Prueba de restauración
+    =Incidentes -> Registro de fecha, alcance y acciones
+}
+
+::U4-43-MC004::
+¿Qué elemento hace verificable una regla de política?
+{
+    =Responsable, frecuencia y evidencia # Correcto\: permite demostrar cumplimiento.
+    ~Longitud de una leyenda # No garantiza comprobación.
+    ~Una frase sin responsable # No es verificable.
+    ~Uso de marcas corporativas # No establece cumplimiento técnico.
+}
+
+::U4-43-MS002::
+Seleccione responsabilidades típicas de una política institucional.
+{
+    ~%33.3333%Usuarios protegen credenciales # Es una obligación individual.
+    ~%33.3333%Sistemas administra cuentas y respaldos # Es una responsabilidad técnica.
+    ~%33.3333%Dirección aprueba y asigna recursos # La dirección debe respaldar la política.
+    ~%-100%Nadie debe revisar excepciones # Impediría controlar desviaciones.
+}
+
+$CATEGORY: $course$/Administracion de Redes/Unidad 4/4.4 Mecanismos de seguridad físicos y lógicos
+
+::U4-44-MC001::
+¿Qué herramienta calcula una huella SHA-256 de un archivo?
+{
+    =sha256sum # Correcto\: genera o verifica un digest SHA-256.
+    ~UFW # Administra reglas de firewall.
+    ~Wireshark # Captura tráfico.
+    ~Nmap # Descubre equipos y puertos.
+}
+
+::U4-44-VF001::Una función hash puede detectar cambios en un archivo, pero no demuestra por sí sola quién realizó el cambio. {TRUE#Para autenticidad se requieren firmas, permisos y registros.}
+
+::U4-44-REL001::
+Relacione el mecanismo con su aplicación.
+{
+    =UFW -> Firewall de Linux
+    =ACL de red -> Filtrado por origen, destino y puerto
+    =SHA-256 -> Huella de integridad
+    =SSH -> Administración remota cifrada
+}
+
+::U4-44-MS001::
+Seleccione controles físicos o lógicos de defensa en profundidad.
+{
+    ~%33.3333%Cerradura y control de visitantes # Protege físicamente.
+    ~%33.3333%Firewall y segmentación # Protegen por capas lógicas.
+    ~%33.3333%Respaldo y monitoreo # Apoyan recuperación y detección.
+    ~%-100%Mostrar contraseñas en pantalla # No es un control seguro.
+}
+
+::U4-44-MC002::
+¿Qué estrategia de firewall reduce exposición entrante?
+{
+    ~Permitir todo por defecto # Aumenta exposición.
+    =Denegar entradas por defecto y permitir servicios necesarios # Correcto\: aplica mínimo acceso.
+    ~Eliminar todos los registros # Impide auditoría.
+    ~Abrir todos los puertos # No limita superficie de ataque.
+}
+
+::U4-44-VF002::El cifrado garantiza control de acceso y permisos correctos sin configurar autorizaciones. {FALSE#Cifrado protege datos, pero no sustituye autenticación ni autorización.}
+
+::U4-44-MC003::
+¿Qué acción es necesaria antes de modificar una regla crítica de firewall?
+{
+    =Respaldar la configuración y preparar reversión # Correcto\: reduce riesgo de bloqueo.
+    ~Publicar la configuración # Puede revelar detalles sensibles.
+    ~Cerrar la consola inmediatamente # Elimina el acceso de recuperación.
+    ~Permitir primero todo el tráfico # Aumenta exposición innecesariamente.
+}
+
+::U4-44-REL002::
+Relacione la herramienta con su aplicación en seguridad.
+{
+    =Wireshark -> Analizar tráfico capturado
+    =journalctl -> Consultar registros systemd
+    =ss -> Observar sockets y puertos activos
+    =Respaldo restaurado -> Validar recuperación
+}
+
+::U4-44-MC004::
+¿Qué prueba demuestra mejor que un respaldo es recuperable?
+{
+    ~Existencia del archivo únicamente # No demuestra restauración.
+    =Restauración controlada # Correcto\: valida el proceso de recuperación.
+    ~Nombre largo # No prueba recuperación.
+    ~Compra de más disco # No verifica integridad ni restauración.
+}
+
+::U4-44-MS002::
+Seleccione prácticas antes de ejecutar una prueba de un control.
+{
+    ~%33.3333%Definir el comportamiento esperado # Establece criterio.
+    ~%33.3333%Ejecutar en entorno autorizado # Limita impacto.
+    ~%33.3333%Registrar hora y resultado # Produce evidencia.
+    ~%-100%Modificar variables sin documentación # Reduce trazabilidad.
+}
+
+$CATEGORY: $course$/Administracion de Redes/Unidad 4/4.5 Resolución de problemas de seguridad
+
+::U4-45-MC001::
+¿Cuál es el primer paso de una respuesta profesional ante un síntoma de seguridad?
+{
+    ~Cambiar muchas variables a la vez # Dificulta identificar la causa.
+    =Registrar el incidente y determinar el alcance # Correcto\: inicia identificación y trazabilidad.
+    ~Publicar datos sensibles # Inapropiado.
+    ~Declarar la causa sin evidencia # No cumple rigor técnico.
+}
+
+::U4-45-VF001::Contener un incidente puede incluir aislar temporalmente un nodo o revocar credenciales. {TRUE#La contención limita propagación o impacto.}
+
+::U4-45-REL001::
+Relacione la fuente de evidencia con su uso.
+{
+    =journalctl -> Consultar registros del sistema
+    =ss -> Revisar puertos y sockets
+    =ip -> Examinar interfaces y rutas
+    =sha256sum -> Verificar integridad de archivos
+}
+
+::U4-45-MS001::
+Seleccione fases válidas de resolución de incidentes.
+{
+    ~%33.3333%Identificación y registro # Reconoce el problema y el alcance.
+    ~%33.3333%Contención # Limita propagación o daño.
+    ~%33.3333%Recuperación y validación # Restaura y verifica un estado seguro.
+    ~%-100%Modificar todo el sistema sin registro # No aporta trazabilidad.
+}
+
+::U4-45-MC002::
+¿Qué criterio ayuda a priorizar un incidente?
+{
+    =Impacto y urgencia # Correcto\: consideran daño y rapidez de crecimiento.
+    ~Color del equipo # No es criterio técnico.
+    ~Cantidad de mensajes enviados por una persona # No sustituye impacto y urgencia.
+    ~Orden alfabético # No permite priorización segura.
+}
+
+::U4-45-VF002::Resolver el síntoma garantiza que se eliminó la causa raíz. {FALSE#Puede ser necesaria una investigación posterior para prevenir recurrencia.}
+
+::U4-45-MC003::
+¿Qué herramienta permite consultar registros administrados por systemd?
+{
+    =journalctl # Correcto\: consulta el journal de systemd.
+    ~Nmap # Descubre puertos.
+    ~ACL # Filtra tráfico.
+    ~SHA-256 # Calcula huellas.
+}
+
+::U4-45-REL002::
+Relacione la etapa con su propósito.
+{
+    =Hipótesis -> Explicación comprobable
+    =Contención -> Limitar propagación o impacto
+    =Recuperación -> Restaurar estado seguro
+    =Causa raíz -> Determinar por qué ocurrió el incidente
+}
+
+::U4-45-MC004::
+¿Qué contenido debe incluir el cierre técnico de un incidente?
+{
+    =Línea de tiempo, evidencia, impacto y controles preventivos # Correcto\: documenta el evento y el aprendizaje.
+    ~Solo el nombre de la herramienta # Insuficiente.
+    ~Datos personales innecesarios # Debe evitarse.
+    ~Una causa declarada sin evidencia # No es cerramiento profesional.
+}
+
+::U4-45-MS002::
+Seleccione controles preventivos posteriores a un incidente.
+{
+    ~%33.3333%Parcheo # Corrige vulnerabilidades.
+    ~%33.3333%Revisión por pares # Reduce errores de configuración.
+    ~%33.3333%Automatización y alertas # Mejora detección y consistencia.
+    ~%-100%Eliminar todos los registros # Impide análisis y trazabilidad.
+}
